@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-11-30T20:26:00+07:00",
+ "updated_at": "2026-11-30T20:27:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-11-30T20:27:00",
+   "direction": "up",
+   "category": "TECH-AI",
+   "headline": "Tesla và SpaceX tiến gần thỏa thuận sáp nhập toàn cổ phiếu; CLSA nâng giá mục tiêu lên 520 USD",
+   "body": "WSJ (Chủ nhật 29/11): hai công ty đàm phán sáp nhập toàn cổ phiếu, có thể chốt trước cuối năm; thương vụ ~3,4 nghìn tỷ USD, lớn nhất lịch sử nếu thành. CLSA nâng Tesla từ Hold lên Outperform, giá mục tiêu 400 → 520 USD. TSLA +2% premarket, đóng cửa thứ Sáu ở 400 USD.",
+   "source": "WSJ / CNBC"
+  },
   {
    "time_vn": "2026-11-30T20:26:00",
    "direction": "neutral",
