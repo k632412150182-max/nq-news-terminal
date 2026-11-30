@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-11-30T21:28:00+07:00",
+ "updated_at": "2026-12-01T00:22:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-01T00:22:00",
+   "direction": "neutral",
+   "category": "TECH-AI",
+   "headline": "Morgan Stanley đổi top pick chip: Broadcom thay Nvidia, mục tiêu 505 USD",
+   "body": "Morgan Stanley (Joseph Moore) chọn Broadcom (AVGO) làm top pick ngành bán dẫn thay Nvidia, giữ Overweight cả hai, mục tiêu AVGO 505 USD (khoảng +61,7% so với giá đóng cửa 27/11). Lý do: NVDA bị gỡ top pick sau biến động ban lãnh đạo, còn AVGO giảm nhiều từ đầu năm nên có dư địa hồi. Phiên thứ Hai: AVGO +4,1% lên 325,37 USD, NVDA -1,2% (giảm khoảng 24% từ đầu tháng). Với NQ đây là luân chuyển trong nhóm chip chứ không phải hạ bậc NVDA — Morgan Stanley vẫn lạc quan với NVDA — nên tác động ròng trung tính.",
+   "source": "Benzinga / Barron's"
+  },
   {
    "time_vn": "2026-11-30T21:28:00",
    "direction": "down",
