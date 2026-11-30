@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-11-27T20:37:00+07:00",
+ "updated_at": "2026-11-30T20:26:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-11-30T20:26:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Tối nay không có sự kiện folder đỏ; ngày mai 1/12 giao dịch bình thường",
+   "body": "Không có sự kiện folder đỏ hay phát biểu Fed nào tối nay. Động lực chính là 3 diễn biến cuối tuần: sáp nhập Tesla–SpaceX, leo thang Hormuz và Trump chặn Israel đánh Iran. Ngày mai thứ Ba 1/12, NYSE/Nasdaq và thị trường trái phiếu đều mở cửa bình thường.",
+   "source": "ForexFactory feed / NYSE"
+  },
   {
    "time_vn": "2026-11-27T20:37:00",
    "direction": "down",
