@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-11-30T20:29:00+07:00",
+ "updated_at": "2026-11-30T21:19:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-11-30T21:19:00",
+   "direction": "neutral",
+   "category": "TECH-AI",
+   "headline": "Nvidia mở rộng tuân thủ kiểm soát xuất khẩu, bắt buộc theo dõi chip chống tuồn sang Trung Quốc",
+   "body": "Nvidia vừa công bố mở rộng chương trình an ninh quốc gia và kiểm soát xuất khẩu: bắt buộc dùng Fleet Intelligence để xác minh danh tính và vị trí chip cho các nhà cung cấp Neocloud ngoài Mỹ, áp dụng quy tắc truy cập từ xa mới của Bộ Thương mại Mỹ, đồng thời lập vị trí Chief Compliance Officer mới cùng Chief Security Officer và VP Global Intelligence/National Security. Động thái ra ngay trước phiên điều trần của Jensen Huang trước Hạ viện ngày 1/12, cho thấy Nvidia chủ động siết kiểm soát sau loạt điều tra về chip tuồn sang Trung Quốc.",
+   "source": "NVIDIA Newsroom / Reuters"
+  },
   {
    "time_vn": "2026-11-30T20:29:00",
    "direction": "up",
