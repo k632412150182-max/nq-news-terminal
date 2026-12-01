@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-01T20:36:00+07:00",
+ "updated_at": "2026-12-01T20:39:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-01T20:39:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "OpenAI chật vật chốt vòng huy động 20 tỷ USD, hạ định giá xuống 1,25 nghìn tỷ USD",
+   "body": "Financial Times (1/12): OpenAI phải hạ mục tiêu huy động từ 30 tỷ USD (định giá từ 1,4 nghìn tỷ USD hồi tháng 9) xuống tối đa 20 tỷ USD ở định giá 1,25 nghìn tỷ USD vì nhu cầu nhà đầu tư yếu, đồng thời lùi IPO sang nửa đầu 2027. Quý gần nhất OpenAI lỗ hoạt động khoảng 13,5 tỷ USD (gồm chi phí cổ phiếu), so với chỉ 567 triệu USD của Anthropic — củng cố nghi ngờ về định giá AI, đúng mạch bán tháo AI đang đè NQ; OpenAI là khách mua compute lớn nhất nên khó huy động vốn có thể lan sang kỳ vọng nhu cầu chip/AI của NVDA và các mega-cap.",
+   "source": "Financial Times (via the-decoder.com)"
+  },
   {
    "time_vn": "2026-12-01T20:36:00",
    "direction": "down",
