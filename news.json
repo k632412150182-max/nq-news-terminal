@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-01T21:42:00+07:00",
+ "updated_at": "2026-12-01T22:25:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-01T22:25:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "NYT: Hơn 800 triệu USD chip AI Nvidia vẫn chảy tới Megaspeed dù bị chặn bán; Huang từng được xếp gặp Alice Huang sau cuộc thẩm vấn",
+   "body": "Điều tra NYT ngày 1/12: hồ sơ vận chuyển cho thấy chi nhánh Megaspeed ở Malaysia nhận hơn 800 triệu USD công nghệ AI chứa chip Nvidia (chủ yếu Blackwell) từ 10/2025–2/2026, dù Nvidia nói đã chặn bán từ hè 2025. Lịch trình nội bộ còn cho thấy Jensen Huang được xếp ăn tối với Megaspeed ngày 16/7/2025 và gặp riêng Alice Huang 1 giờ ngày 18/7 — sau khi bà bị thẩm vấn và tịch thu hộ chiếu tháng 6/2025; NYT nói chưa rõ 2 cuộc gặp có diễn ra không. Tin ra đúng ngày Huang điều trần kín trước Hạ viện.",
+   "source": "NYT (via The Defiant)"
+  },
   {
    "time_vn": "2026-12-01T21:42:00",
    "direction": "neutral",
