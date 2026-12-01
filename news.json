@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-01T20:48:00+07:00",
+ "updated_at": "2026-12-01T21:00:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-01T21:00:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Hồ sơ Megaspeed hé lộ 13,3 tỷ USD hợp đồng chip AI Nvidia với công ty con của Alibaba và nhà cung cấp liên quan Inspur",
+   "body": "Reuters công bố hồ sơ nội bộ Megaspeed (110 hợp đồng 2024–2025) ghi 13,3 tỷ USD hợp đồng phần cứng AI Nvidia chịu kiểm soát xuất khẩu: công ty con của Alibaba tại Singapore đặt cọc 2,12 tỷ USD cho 615 hệ thống và đặt hàng 1,52 tỷ USD cho 440 hệ thống chip Blackwell; nhà cung cấp liên quan Inspur gồm 804 triệu USD module GB300, 578 triệu USD máy chủ H100 và 547 triệu USD máy chủ H200. Bằng chứng quy mô lớn nhất về đường chip Nvidia sang Trung Quốc, công bố đúng ngày Huang điều trần kín trước Quốc hội — củng cố khả năng siết kiểm soát xuất khẩu, gây áp lực lên NVDA. Lưu ý: Reuters nói rõ hồ sơ không tiết lộ người dùng cuối, không cho thấy phần cứng đã tới Trung Quốc, và con số gồm cả đặt cọc/khoản vay/giao dịch trùng lặp, không phải doanh thu đã giao.",
+   "source": "Reuters"
+  },
   {
    "time_vn": "2026-12-01T20:48:00",
    "direction": "down",
