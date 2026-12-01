@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-01T21:11:00+07:00",
+ "updated_at": "2026-12-01T21:42:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-01T21:42:00",
+   "direction": "neutral",
+   "category": "TECH-AI",
+   "headline": "CEO Nvidia Jensen Huang ra điều trần trước Quốc hội, phủ nhận làm lộ bí mật cho Trung Quốc",
+   "body": "CEO Nvidia Jensen Huang hôm nay (1/12, giờ Mỹ) đã ra điều trần kín trước 2 ủy ban Hạ viện về vụ bê bối tình ái với người bị nghi là gián điệp Trung Quốc và nghi vấn Nvidia lách kiểm soát xuất khẩu chip AI. Ông thừa nhận \"mắc sai lầm nghiêm trọng trong đời tư\" nhưng khẳng định chưa từng cung cấp thông tin nhạy cảm hay bí mật nào của Nvidia cho Alice Huang, và Nvidia tuân thủ đầy đủ luật kiểm soát xuất khẩu. Chưa có cáo buộc mới nào lộ ra; mốc tiếp theo là phiên điều trần công khai trước Ủy ban Ngân hàng Thượng viện ngày 3/12.",
+   "source": "Reuters / CNA"
+  },
   {
    "time_vn": "2026-12-01T21:11:00",
    "direction": "up",
