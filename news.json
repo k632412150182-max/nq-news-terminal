@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-01T21:00:00+07:00",
+ "updated_at": "2026-12-01T21:11:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-01T21:11:00",
+   "direction": "up",
+   "category": "TECH-AI",
+   "headline": "Jensen Huang khai trước Quốc hội: không tin Alice Huang là gián điệp, không đưa thông tin nhạy cảm cho bà",
+   "body": "Lời khai chuẩn bị của CEO Nvidia Jensen Huang trước phiên điều trần kín của 3 ủy ban Hạ viện hôm nay (1/12, rò rỉ qua FT): ông nói không tin Alice Huang — cựu lãnh đạo Megaspeed — là tài sản tình báo Trung Quốc hay gián điệp, chưa từng đưa thông tin nhạy cảm của Nvidia cho bà, và chưa từng nhận cảnh báo phòng vệ nào từ chính phủ Mỹ. WSJ: quan chức Mỹ đã brief Quốc hội là không có bằng chứng Trung Quốc dàn xếp vụ ngoại tình để do thám Huang. Tín hiệu hạ nhiệt cho NVDA — cổ phiếu nặng nhất Nasdaq-100 — ngay trong ngày điều trần; lưu ý phiên kín không tuyên thệ, điều tra với Megaspeed vẫn tiếp diễn, điều trần công khai trước Thượng viện vào thứ Năm 3/12.",
+   "source": "Financial Times / WSJ"
+  },
   {
    "time_vn": "2026-12-01T21:00:00",
    "direction": "down",
