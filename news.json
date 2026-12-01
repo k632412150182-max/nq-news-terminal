@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-01T20:39:00+07:00",
+ "updated_at": "2026-12-01T20:45:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-01T20:45:00",
+   "direction": "up",
+   "category": "TECH-AI",
+   "headline": "J.P. Morgan: Anthropic sắp vào Nasdaq-100, quỹ chỉ số sẽ phải mua khoảng 12,7 tỷ USD cổ phiếu ANT",
+   "body": "J.P. Morgan ra note ngày 1/12: Anthropic (ANT) dự kiến được thêm vào Nasdaq-100 trong đợt tái cơ cấu thường niên, Nasdaq công bố kết quả ngày 11/12. Các quỹ theo chỉ số sẽ phải mua khoảng 12,7 tỷ USD cổ phiếu ANT — dòng mua cưỡng bức lớn nhất đợt này; toàn đợt tái cơ cấu tạo ra ~80 tỷ USD giao dịch danh nghĩa, và CoreWeave dự kiến bị loại. Lưu ý: đây mới là dự báo của J.P. Morgan, chưa phải quyết định chính thức của Nasdaq, và tỷ trọng ANT sẽ bị giới hạn vì free-float nhỏ sau IPO.",
+   "source": "Reuters"
+  },
   {
    "time_vn": "2026-12-01T20:39:00",
    "direction": "down",
