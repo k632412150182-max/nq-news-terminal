@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-01T22:25:00+07:00",
+ "updated_at": "2026-12-01T22:28:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-01T22:28:00",
+   "direction": "up",
+   "category": "TECH-AI",
+   "headline": "CFO Nvidia: kế hoạch tăng trưởng vẫn nguyên vẹn dù bị siết xuất khẩu và khủng hoảng lãnh đạo; nhu cầu vẫn vượt cung",
+   "body": "CFO Colette Kress nói tại hội nghị UBS Global Technology and AI ngày 1/12 rằng nhu cầu chip AI vẫn vượt cung và không có dấu hiệu chi tiêu AI của các hãng cloud đạt đỉnh trong 2027–2028. Bà cũng cho biết báo cáo 10-Q quý 3 đã gần hoàn tất và đúng tiến độ trước hạn nộp 4/12, đồng thời Nvidia sẽ tuân thủ cuộc điều tra của SEC.",
+   "source": "Reuters"
+  },
   {
    "time_vn": "2026-12-01T22:25:00",
    "direction": "down",
