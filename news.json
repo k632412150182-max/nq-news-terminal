@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-01T20:25:00+07:00",
+ "updated_at": "2026-12-01T20:28:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-01T20:28:00",
+   "direction": "up",
+   "category": "TECH-AI",
+   "headline": "Trump cân nhắc để chính phủ Mỹ nắm cổ phần Nvidia, NVDA tăng 4% premarket",
+   "body": "Semafor dẫn nguồn quan chức cấp cao Nhà Trắng: Trump đã nêu riêng ý tưởng chính phủ Mỹ mua cổ phần Nvidia, tương tự thương vụ nắm ~10% Intel tháng 8/2025; chưa đàm phán trực tiếp với Nvidia, chưa có quy mô hay cơ chế cụ thể. NVDA tăng hơn 4% premarket, Nasdaq 100 futures tăng 0,9%.",
+   "source": "Semafor / Bloomberg"
+  },
   {
    "time_vn": "2026-12-01T20:25:00",
    "direction": "neutral",
