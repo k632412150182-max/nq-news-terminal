@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-02T20:41:00+07:00",
+ "updated_at": "2026-12-02T20:51:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-02T20:51:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Reuters: Tencent, Alibaba, ByteDance chuyển ngân sách chip Nvidia 2027 sang chip nội địa Trung Quốc",
+   "body": "Tencent đang cân nhắc chuyển tới một nửa ngân sách mua và thuê chip Nvidia năm 2027 — dự kiến ít nhất 30 tỷ nhân dân tệ (khoảng 4,2 tỷ USD) — sang nhà cung cấp nội địa như Huawei và Enflame; Alibaba và ByteDance cũng chuyển một phần ngân sách tương tự. Các hãng chưa chốt mức chuyển vì còn chờ xem Washington siết kiểm soát xuất khẩu tới đâu. Tín hiệu nhu cầu chip Nvidia từ Trung Quốc suy yếu, đè thêm lên NVDA vốn đã chịu áp lực sau lời khai của Huang tối nay.",
+   "source": "Reuters"
+  },
   {
    "time_vn": "2026-12-02T20:41:00",
    "direction": "down",
