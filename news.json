@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-01T22:28:00+07:00",
+ "updated_at": "2026-12-02T20:29:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-02T20:29:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Tối nay không có sự kiện folder đỏ; ngày mai 03/12 thị trường Mỹ giao dịch bình thường",
+   "body": "Tối nay không có sự kiện folder đỏ nào theo lịch ForexFactory. Ngày mai thứ Năm 03/12, NYSE/Nasdaq giao dịch bình thường 09:30–16:00 ET, không có bank holiday. Đáng chú ý ngày mai: Jensen Huang điều trần công khai trước Ủy ban Ngân hàng Thượng viện lúc 10:00 ET (22:00 giờ VN).",
+   "source": "ForexFactory / NYSE"
+  },
   {
    "time_vn": "2026-12-01T22:28:00",
    "direction": "up",
