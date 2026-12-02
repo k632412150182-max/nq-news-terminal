@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-02T20:51:00+07:00",
+ "updated_at": "2026-12-02T21:27:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-02T21:27:00",
+   "direction": "up",
+   "category": "TECH-AI",
+   "headline": "AWS đưa Claude lên hạ tầng tại chỗ của doanh nghiệp lần đầu tiên",
+   "body": "AWS và Anthropic công bố tại re:Invent: doanh nghiệp có thể chạy Claude trong trung tâm dữ liệu của mình qua AWS AI Factories và Bedrock, kèm dịch vụ Claude Managed Agents cho Bedrock; phần cứng Nitro v7 cách ly dữ liệu khách hàng khỏi cả AWS lẫn Anthropic. Chưa công bố giá trị hợp đồng nên tác động lên AMZN/ANT tối nay có thể chỉ ở mức vừa phải.",
+   "source": "TechCrunch"
+  },
   {
    "time_vn": "2026-12-02T20:51:00",
    "direction": "down",
