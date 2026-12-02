@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-02T20:29:00+07:00",
+ "updated_at": "2026-12-02T20:33:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-02T20:33:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Tổng cố vấn Nvidia ra điều trần tối nay: từng liên hệ trực tiếp điều tra viên vụ Megaspeed, tham gia xin giấy phép chip H200 cho Trung Quốc",
+   "body": "Tổng cố vấn Tim Teter ra điều trần kín trước các ủy ban Hạ viện lúc 21:00 giờ VN tối nay. Reuters: tháng 8/2025 ông trực tiếp liên hệ điều tra viên Bộ Thương mại đang điều tra Megaspeed và nói làm vậy với sự đồng ý của một quan chức cấp cao — điều khiến các điều tra viên lo ngại; ông cũng tham gia xin giấy phép cho công ty Trung Quốc mua chip H200. Huang khai hôm qua rằng ông dựa vào lời khuyên của Teter cho các quyết định quan trọng. Áp lực lên NVDA tăng thêm sau tin tối nay (NQ futures -0,9%), chờ phiên điều trần công khai trước Thượng viện ngày mai 22:00 giờ VN.",
+   "source": "Reuters"
+  },
   {
    "time_vn": "2026-12-02T20:29:00",
    "direction": "neutral",
