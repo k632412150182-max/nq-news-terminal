@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-03T21:51:00+07:00",
+ "updated_at": "2026-12-03T22:24:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-03T22:24:00",
+   "direction": "up",
+   "category": "TECH-AI",
+   "headline": "Anthropic vượt đỉnh sau IPO, lên gần 120 USD",
+   "body": "Anthropic (ANT) lần đầu vượt đỉnh phiên chào sàn 115,10 USD, cao nhất trong phiên 119,98 USD (+6% so với đóng cửa 111,78 USD hôm qua), ngược dòng lúc NVDA giảm 3,7% và Nasdaq futures giảm hơn 1%. Dòng tiền AI chưa rút mà đang xoay vòng; ANT chưa vào QQQ nên tác động lên NQ là qua tâm lý AI.",
+   "source": "Crypto Briefing / Finnhub"
+  },
   {
    "time_vn": "2026-12-03T21:51:00",
    "direction": "down",
