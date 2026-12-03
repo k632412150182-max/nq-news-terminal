@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-03T20:59:00+07:00",
+ "updated_at": "2026-12-03T21:51:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-03T21:51:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Chip Nvidia dính tới vệ tinh Trung Quốc mà Iran dùng để do thám căn cứ Mỹ",
+   "body": "CNBC: 16 chip Nvidia A800 huấn luyện model AI CGEarthEye cho mạng vệ tinh Jilin-1 của Chang Guang; IRGC mua vệ tinh TEE-01B tháng 9/2024 giá ~36,6 triệu USD, dùng theo dõi căn cứ Mỹ ở Saudi Arabia/Jordan trước và sau đợt tấn công tháng 3. Nvidia nói đã ngừng bán A800 từ 2023 và giao hàng đúng quy định. Tin ra ngay trước phiên điều trần công khai của Huang trước Ủy ban Ngân hàng Thượng viện lúc 22:00 tối nay.",
+   "source": "CNBC"
+  },
   {
    "time_vn": "2026-12-03T20:59:00",
    "direction": "down",
