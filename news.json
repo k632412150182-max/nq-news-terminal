@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-03T23:54:00+07:00",
+ "updated_at": "2026-12-04T00:59:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-04T00:59:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "CBS: Lutnick và cấp phó cản trở điều tra tuồn chip Nvidia sang Trung Quốc, 'vụ án chết trong Bộ Thương mại'",
+   "body": "CBS News dẫn 4 nguồn trong Bộ Thương mại Mỹ: hàng chục cuộc điều tra nghi tuồn chip Nvidia sang Trung Quốc bị đình trệ, 50–60 vụ bị thu hẹp sau các cuộc gặp với Huang và luật sư trưởng Tim Teter, khiến điều tra viên phải chuyển hồ sơ sang FBI. Megaspeed — mua tới 13 tỷ USD server Nvidia — nằm trong số khách hàng bị cản điều tra; người phát ngôn của Lutnick bác bỏ cáo buộc là 'hoàn toàn sai sự thật'.",
+   "source": "CBS News"
+  },
   {
    "time_vn": "2026-12-03T23:54:00",
    "direction": "down",
