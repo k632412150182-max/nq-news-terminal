@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-03T23:07:00+07:00",
+ "updated_at": "2026-12-03T23:17:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-03T23:17:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Huang thừa nhận chip Nvidia đang bị tuồn sang Trung Quốc trong phiên điều trần Thượng viện",
+   "body": "Trong phiên điều trần công khai trước Ủy ban Ngân hàng Thượng viện tối nay, CEO Jensen Huang bị Chủ tịch Tim Scott chất vấn đã thừa nhận 'Regretfully, I do believe that computers are being smuggled with our chips in it' — lần đầu thừa nhận công khai việc tuồn chip, trái với lập trường phủ nhận trước đây; ông cũng bỏ từ đệm 'I do not believe' khi nói về việc cung cấp thông tin nhạy cảm cho Alice Huang. Huang vẫn khẳng định không tin Megaspeed trực tiếp chuyển chip; đây là lời khai trong phiên chất vấn, chưa phải kết luận.",
+   "source": "NY Post / USA Today live"
+  },
   {
    "time_vn": "2026-12-03T23:07:00",
    "direction": "down",
