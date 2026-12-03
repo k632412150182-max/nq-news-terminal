@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-03T22:24:00+07:00",
+ "updated_at": "2026-12-03T22:35:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-03T22:35:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Warren tố CEO Nvidia nói dối để bán chip cho Trung Quốc trong phiên điều trần Thượng viện",
+   "body": "Thượng nghị sĩ Elizabeth Warren tố Jensen Huang nhiều lần nói dối để biện minh cho việc bán chip sang Trung Quốc, gọi đó là chiến lược có chủ đích kiếm hàng tỷ USD từ các công ty bình phong. Chủ tịch ủy ban Tim Scott cảnh báo và yêu cầu Nvidia bảo toàn toàn bộ tài liệu — giọng điệu cứng rắn làm tăng sức ép siết kiểm soát xuất khẩu chip AI với NVDA.",
+   "source": "USA Today / AP / WSJ"
+  },
   {
    "time_vn": "2026-12-03T22:24:00",
    "direction": "up",
