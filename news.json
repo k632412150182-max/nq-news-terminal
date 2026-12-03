@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-03T23:20:00+07:00",
+ "updated_at": "2026-12-03T23:54:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-03T23:54:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Meta sắp thuê hàng chục tỷ USD chip AI của Google, đe dọa nhu cầu chip Nvidia",
+   "body": "Bloomberg (2/12): Meta đang tiến gần tới 2 thỏa thuận thuê TPU của Google, mỗi bên trị giá hàng chục tỷ USD — thuê ~375 MW từ Crux AI (liên doanh Blackstone–Alphabet, chiếm ~75% công suất 500 MW Crux dự kiến cho thuê năm 2027), hợp đồng 5 năm, cộng một thỏa thuận riêng với Google Cloud. Chưa ký gì, điều khoản vẫn đang đàm phán và có thể thay đổi; Meta, Google, Blackstone đều từ chối bình luận. Meta là một trong những khách hàng chip lớn nhất của Nvidia — dòng tiền này chảy sang TPU là đòn trực tiếp vào nhu cầu và sức định giá của NVDA, đúng lúc NVDA đang bị đè nặng bởi phiên điều trần Thượng viện tối nay.",
+   "source": "Bloomberg / 24/7 Wall St."
+  },
   {
    "time_vn": "2026-12-03T23:20:00",
    "direction": "down",
