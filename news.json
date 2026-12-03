@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-03T22:35:00+07:00",
+ "updated_at": "2026-12-03T23:07:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-03T23:07:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Big Tech Trung Quốc từng góp ý sửa điều kiện bán chip H200 của Nvidia",
+   "body": "Theo tóm tắt lời khai kín của Tổng cố vấn Nvidia Tim Teter do Ủy ban Đối ngoại Hạ viện Mỹ công bố ngày 3/12 (Reuters), Bộ Thương mại Mỹ đầu năm 2026 đã chia sẻ dự thảo điều kiện bán chip H200 sang Trung Quốc với Nvidia; Nvidia sau đó lấy ý kiến Alibaba, ByteDance (có thể cả Tencent, Baidu), các hãng này đề xuất sửa đổi và Teter đã truyền đạt lại cho các cơ quan chính phủ Mỹ. Chưa rõ Bộ Thương mại có đưa các sửa đổi đó vào điều kiện cuối cùng hay không — chi tiết mới làm nặng thêm nghi vấn thực thi kiểm soát xuất khẩu lỏng lẻo, đúng lúc Huang đang điều trần công khai trước Thượng viện.",
+   "source": "Reuters"
+  },
   {
    "time_vn": "2026-12-03T22:35:00",
    "direction": "down",
