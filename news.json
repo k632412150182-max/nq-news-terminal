@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-04T22:31:00+07:00",
+ "updated_at": "2026-12-04T22:55:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-04T22:55:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Nvidia có thể trễ hạn nộp báo cáo 10-Q, NVDA giảm 6,5% premarket",
+   "body": "Semafor (phóng viên Rohan Goswami, dẫn nguồn thạo tin) đưa tin sáng thứ Sáu giờ Mỹ: Nvidia dự kiến không nộp kịp báo cáo quý 10-Q, hạn chót là hôm nay 4/12. Diễn biến mới, trái với tuyên bố của CFO Colette Kress ngày 1/12 rằng hồ sơ gần hoàn tất và sẽ nộp đúng hạn. NVDA giảm 6,5% premarket, đầu phiên nới đà giảm về -6,7% (140,47 USD, theo Barron's). Nvidia chưa xác nhận và chưa có hồ sơ nào xuất hiện trên EDGAR.",
+   "source": "Semafor/Reuters/Barron's"
+  },
   {
    "time_vn": "2026-12-04T22:31:00",
    "direction": "neutral",
