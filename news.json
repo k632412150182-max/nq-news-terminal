@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-04T23:33:00+07:00",
+ "updated_at": "2026-12-05T00:25:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-05T00:25:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "CBS: Đối tác 'core' của Nvidia có chủ Trung Quốc, liên hệ quân đội",
+   "body": "Điều tra CBS ngày 04/12: VSTECS — đối tác phân phối core của Nvidia ở Đông Nam Á — có cổ đông nhà nước Trung Quốc và liên hệ quân đội, làm ăn với 4 thực thể bị Mỹ cấm; Aivres và RiCloud AI cũng bị nêu tên. Diễn biến mới trong chuỗi điều tra xuất khẩu chip đang đè NVDA. Lưu ý: CBS nêu rõ VSTECS chưa bị cáo buộc vi phạm xuất khẩu, Aivres không nằm trong danh sách cấm, điều tra không chứng minh RiCloud vi phạm luật.",
+   "source": "CBS News"
+  },
   {
    "time_vn": "2026-12-04T23:33:00",
    "direction": "down",
