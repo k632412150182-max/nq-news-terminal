@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-04T01:20:00+07:00",
+ "updated_at": "2026-12-04T21:06:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-04T21:06:00",
+   "direction": "up",
+   "category": "FOLDER ĐỎ",
+   "headline": "NFP tháng 11 mất 6.000 việc làm, lệch xa dự báo +92K; thất nghiệp 4,0%, lương +0,2%",
+   "body": "Báo cáo việc làm tháng 11 của BLS: Non-Farm chỉ -6.000 việc làm so với dự báo +92K, lại thêm 2 tháng trước bị điều chỉnh giảm tổng 78K. Thất nghiệp giảm còn 4,0% (dự báo 4,1%) nhưng chủ yếu do lực lượng lao động thu hẹp 178K; lương giờ trung bình +0,2% m/m (dự báo 0,3%), y/y +3,0% đúng dự báo. Số liệu yếu làm dịu lo ngại Fed tăng lãi suất mạnh trước cuộc họp 09/12, Nasdaq-100 futures thu hẹp đà giảm sau khi số ra.",
+   "source": "BLS / Reuters"
+  },
   {
    "time_vn": "2026-12-04T01:20:00",
    "direction": "down",
