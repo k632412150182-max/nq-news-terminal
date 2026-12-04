@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-04T21:06:00+07:00",
+ "updated_at": "2026-12-04T21:15:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-04T21:15:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "OpenAI hụt doanh thu, futures Nasdaq-100 trượt ~2%",
+   "body": "WSJ: doanh thu thường niên hoá của OpenAI đi ngang ~50 tỷ USD cuối tháng 11, thấp hơn ~20% so với mục tiêu nội bộ quý 4 do GPT-6.2 ra mắt nhạt; Nasdaq-100 futures -1,8–2,2%, AMD -6%, Marvell -6%, Intel -5% trong premarket. NFP tháng 11 yếu (-6K vs dự báo +92K) đã giúp futures thu hẹp đà giảm còn khoảng -1,4%.",
+   "source": "WSJ/Reuters"
+  },
   {
    "time_vn": "2026-12-04T21:06:00",
    "direction": "up",
