@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-04T21:15:00+07:00",
+ "updated_at": "2026-12-04T22:31:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-04T22:31:00",
+   "direction": "neutral",
+   "category": "TECH-AI",
+   "headline": "Tesla bắt đầu triển khai FSD tại Trung Quốc, mới chỉ được phê duyệt một phần",
+   "body": "Tesla đã bắt đầu đẩy phần mềm Tesla Assisted Driving (bản FSD V14, hỗ trợ lái L2 có giám sát) tới chủ xe Trung Quốc từ tối 04/12, sau khi được phê duyệt một phần. Gói giá 64.000 NDT (~9.600 USD), chỉ xe chip HW4 mới dùng được, xe HW3 không lên được; Musk hứa chủ xe HW3 được chuyển gói sang xe mới với giá ưu đãi (chưa có mức cụ thể). TSLA -1,7% premarket nên tác động lên NQ tối nay có hạn.",
+   "source": "Reuters/IBD/Bloomberg"
+  },
   {
    "time_vn": "2026-12-04T21:15:00",
    "direction": "down",
