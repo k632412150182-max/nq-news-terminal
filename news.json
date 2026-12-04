@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-04T23:07:00+07:00",
+ "updated_at": "2026-12-04T23:33:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-04T23:33:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Thượng viện ủy quyền trát hầu tòa Bộ trưởng Lutnick về vụ chip Nvidia lọt sang Trung Quốc",
+   "body": "Ủy ban Ngân hàng Thượng viện bỏ phiếu ủy quyền phát trát hầu tòa Bộ trưởng Thương mại Howard Lutnick nếu ông không ra điều trần công khai ngày 17/12 về việc chip AI tiên tiến của Nvidia lọt sang Trung Quốc. Trát chưa phát hành — Lutnick đã đồng ý điều trần; đây là bước leo thang chính thức mới trong chuỗi điều tra Nvidia, đè thêm lên NVDA vốn đã giảm mạnh tối nay vì tin trễ nộp 10-Q.",
+   "source": "USA Today / NY Post"
+  },
   {
    "time_vn": "2026-12-04T23:07:00",
    "direction": "down",
