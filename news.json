@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-07T20:30:00+07:00",
+ "updated_at": "2026-12-07T20:32:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-07T20:32:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Bernstein hạ bậc Micron, cắt mục tiêu giá từ 1.300 USD xuống 760 USD, nhóm chip đồng loạt giảm",
+   "body": "Bernstein hạ Micron từ Outperform xuống Market Perform, cắt mục tiêu giá từ 1.300 USD xuống 760 USD vì nhu cầu từ các nhà cung cấp cloud Trung Quốc suy yếu và giá memory có thể đạt đỉnh trong 6–12 tháng tới. Micron giảm khoảng 3–4% premarket, Nvidia giảm khoảng 4–4,5%, SanDisk giảm gần 5%, Nasdaq 100 futures giảm khoảng 0,5–1%.",
+   "source": "Yahoo Finance / Bernstein"
+  },
   {
    "time_vn": "2026-12-07T20:30:00",
    "direction": "down",
