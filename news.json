@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-05T00:25:00+07:00",
+ "updated_at": "2026-12-07T20:28:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-07T20:28:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Tối nay không có sự kiện folder đỏ; ngày mai 08/12 giao dịch bình thường",
+   "body": "Tối nay không có số liệu kinh tế Mỹ hay phát biểu Fed nào đáng canh; phiên Mỹ giao dịch bình thường. Ngày mai thứ Ba 08/12 cũng là ngày giao dịch bình thường (NYSE/Nasdaq mở cửa 9:30–16:00 ET, không có bank holiday USD); ngày nghỉ gần nhất vẫn là Christmas Eve 24/12 (đóng sớm 13:00 ET) và Christmas Day 25/12 (đóng cửa).",
+   "source": "ForexFactory feed / NYSE"
+  },
   {
    "time_vn": "2026-12-05T00:25:00",
    "direction": "down",
