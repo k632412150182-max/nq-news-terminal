@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-07T23:07:00+07:00",
+ "updated_at": "2026-12-07T23:23:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-07T23:23:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Nvidia có thỏa thuận không công khai với Bắc Kinh về vụ mua Mellanox, giấu Mỹ tới tuần trước",
+   "body": "Chủ tịch Ủy ban Hạ viện về Trung Quốc Moolenaar công bố 2/12: Nvidia cam kết không đưa công nghệ then chốt về Mỹ để đổi lấy Bắc Kinh phê duyệt vụ mua Mellanox (~7 tỷ USD, 2020). CEO Jensen Huang xác nhận tại phiên điều trần Thượng viện 3/12, nhưng công nghệ nào và thỏa thuận còn hiệu lực hay không vẫn chưa rõ — làm tăng rủi ro kiểm soát xuất khẩu với NVDA, cổ phiếu nặng nhất Nasdaq-100.",
+   "source": "CBS News"
+  },
   {
    "time_vn": "2026-12-07T23:07:00",
    "direction": "down",
