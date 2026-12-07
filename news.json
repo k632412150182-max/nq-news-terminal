@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-07T21:41:00+07:00",
+ "updated_at": "2026-12-07T21:46:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-07T21:46:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Nvidia rơi thêm -7% đầu phiên sau vụ trễ nộp 10-Q",
+   "body": "NVDA trượt về 128,86 USD (-7,2% so với đóng cửa thứ Sáu 138,81 USD; thấp nhất phiên 126,54 USD, -8,8%) lúc 9:42 giờ ET, nối tiếp đà bán sau khi Nvidia trễ nộp 10-Q vì material weaknesses trong kiểm soát nội bộ.",
+   "source": "TIKR / Finnhub"
+  },
   {
    "time_vn": "2026-12-07T21:41:00",
    "direction": "down",
