@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-07T20:32:00+07:00",
+ "updated_at": "2026-12-07T20:41:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-07T20:41:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "DOJ điều tra cựu giám đốc Megaspeed Alice Huang vì nghi làm đặc vụ nước ngoài, NVDA giảm ~5% premarket",
+   "body": "CBS đưa tin tối Chủ nhật 06/12: DOJ/FBI đang điều tra Alice Huang, cựu giám đốc Megaspeed, về khả năng vi phạm luật đặc vụ nước ngoài (FARA, 18 U.S.C. 951). Bà chưa bị buộc tội; cuộc điều tra tách biệt với vụ kiểm soát xuất khẩu chip AI sang Trung Quốc. Bộ trưởng Tư pháp Todd Blanche khẳng định DOJ hiện không có bằng chứng Nvidia hay CEO Jensen Huang phạm tội. NVDA premarket về ~133 USD (-5% so với đóng cửa thứ Sáu 138,81 USD), Nasdaq futures -1%.",
+   "source": "CBS/Forbes"
+  },
   {
    "time_vn": "2026-12-07T20:32:00",
    "direction": "down",
