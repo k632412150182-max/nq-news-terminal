@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-07T20:46:00+07:00",
+ "updated_at": "2026-12-07T21:41:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-07T21:41:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Tesla rơi sâu hơn về -12% ngay đầu phiên sau khi chấm dứt đàm phán với SpaceX",
+   "body": "TSLA mở cửa 370,81 USD rồi trượt về 359,41 USD (-12,5% so với đóng cửa thứ Sáu 410,65 USD) lúc 9:40 giờ ET, sâu hơn hẳn mức -8–9% premarket đã báo tối nay. Đà bán nối tiếp sau khi Tesla–SpaceX chấm dứt đàm phán sáp nhập; Nasdaq mở cửa trong sắc đỏ theo đà futures.",
+   "source": "Finnhub / Straits Times / Reuters"
+  },
   {
    "time_vn": "2026-12-07T20:46:00",
    "direction": "down",
