@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-07T23:23:00+07:00",
+ "updated_at": "2026-12-08T20:25:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-08T20:25:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Tối nay không có sự kiện folder đỏ; ngày mai 09/12 giao dịch bình thường",
+   "body": "Không có sự kiện folder đỏ nào liên quan NQ/QQQ tối thứ Ba 08/12. Ngày mai thứ Tư 09/12 NYSE/Nasdaq mở cửa bình thường 9:30–16:00 ET, không có bank holiday USD; ngày nghỉ gần nhất là Christmas Eve 24/12 đóng sớm và Christmas Day 25/12 đóng cửa.",
+   "source": "ForexFactory feed"
+  },
   {
    "time_vn": "2026-12-07T23:23:00",
    "direction": "down",
