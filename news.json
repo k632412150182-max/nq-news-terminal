@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-08T22:25:00+07:00",
+ "updated_at": "2026-12-08T23:29:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-08T23:29:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "DOJ mở niêm phong cáo trạng: CEO Trung Quốc chuyển lậu chip AI Nvidia sang Trung Quốc qua Megaspeed",
+   "body": "Bộ Tư pháp Mỹ mở niêm phong cáo trạng bổ sung ngày 08/12, cáo buộc Shuwei Sam Shao tài trợ mua server Super Micro chứa chip AI Nvidia rồi phối hợp chuyển sang Trung Quốc — cáo buộc dứt khoát nhất từ trước tới nay rằng Megaspeed tiếp tay buôn lậu chip. Nvidia không bị cáo buộc, nhưng leo thang pháp lý này siết rủi ro kiểm soát xuất khẩu với NVDA, cổ phiếu nặng nhất QQQ.",
+   "source": "AP"
+  },
   {
    "time_vn": "2026-12-08T22:25:00",
    "direction": "down",
