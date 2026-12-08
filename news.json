@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-08T21:06:00+07:00",
+ "updated_at": "2026-12-08T22:25:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-08T22:25:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "NYT: Nhiều lãnh đạo Megaspeed tiếp xúc với tình báo Trung Quốc, bê bối Nvidia mở rộng",
+   "body": "NYT dẫn quan chức tình báo Mỹ: nhiều lãnh đạo đương nhiệm và cựu lãnh đạo Megaspeed (khách hàng lớn của Nvidia) đã tiếp xúc với Bộ An ninh Quốc gia Trung Quốc (MSS), một số có thể từng là tài sản tình báo — mở rộng đáng kể so với trước đây khi chỉ nêu tên Alice Huang. Chưa có bằng chứng MSS dựng Megaspeed làm bình phong; Megaspeed nói đang hợp tác. NVDA đã -16% trong 4 phiên, 10-Q trễ hạn nộp ngày mai 09/12, Huang điều trần kín tại Hạ viện 10/12.",
+   "source": "NYT"
+  },
   {
    "time_vn": "2026-12-08T21:06:00",
    "direction": "down",
