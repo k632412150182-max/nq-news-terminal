@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-08T20:25:00+07:00",
+ "updated_at": "2026-12-08T21:06:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-08T21:06:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Nvidia: lô RTX Pro 5500 cho Trung Quốc khó giao lúc này, ~2 triệu chip đã đặt có nguy cơ treo",
+   "body": "Nvidia báo khách Trung Quốc rằng các lô RTX Pro 5500 khó giao lúc này, có thể xem lại sau khi rà soát mảng kinh doanh tại Trung Quốc — các hãng công nghệ Trung Quốc đã đặt tổng cộng ~2 triệu chip này; nguồn cung H200 cũng bất định. Giá chợ đen RTX 5090 (chip bị cấm xuất) tăng từ 20.000 lên 50.000 nhân dân tệ trong 5 tháng (+150%) vì khan hàng.",
+   "source": "Financial Times (qua Benzinga/ThePrint)"
+  },
   {
    "time_vn": "2026-12-08T20:25:00",
    "direction": "neutral",
