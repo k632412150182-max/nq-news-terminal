@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-08T23:29:00+07:00",
+ "updated_at": "2026-12-09T20:25:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-09T20:25:00",
+   "direction": "neutral",
+   "category": "FED",
+   "headline": "FOMC quyết định lãi suất rạng sáng mai: dự báo tăng 25bp lên 4,25%",
+   "body": "02:00 rạng sáng mai 10/12: Federal Funds Rate dự báo 4,25% (kỳ trước 4,00%, thị trường pricing gần như chắc chắn +25bp), FOMC Economic Projections (SEP/dot plot mới) và FOMC Statement; 02:30 họp báo Chủ tịch Powell. Cả 4 sự kiện đều sau nửa đêm giờ VN nên chỉ nêu trong lịch, không nhắc giữa đêm. Điểm quyết định là SEP/dot plot và giọng Powell về lộ trình 2027. Ngày mai 10/12 thị trường Mỹ giao dịch bình thường, không có bank holiday.",
+   "source": "ForexFactory"
+  },
   {
    "time_vn": "2026-12-08T23:29:00",
    "direction": "down",
