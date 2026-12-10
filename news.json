@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-10T15:18:00+07:00",
+ "updated_at": "2026-12-10T20:26:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-10T20:26:00",
+   "direction": "volatile",
+   "category": "FOLDER ĐỎ",
+   "headline": "Preview tối nay: CPI Mỹ 20:30 — Core CPI y/y dự báo 2,9%",
+   "body": "Folder đỏ 20:30 giờ VN: Core CPI m/m dự báo 0,2% (kỳ trước 0,3%), Core CPI y/y 2,9% (2,6%), CPI m/m -0,1% (0,4%), CPI y/y 3,7% (3,7%). Lệch dự báo theo either hướng đều có thể giật NQ/QQQ mạnh ngay lúc công bố.",
+   "source": "ForexFactory feed"
+  },
   {
    "time_vn": "2026-12-10T15:18:00",
    "direction": "down",
