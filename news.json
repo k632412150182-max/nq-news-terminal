@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-09T23:07:00+07:00",
+ "updated_at": "2026-12-10T15:18:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-10T15:18:00",
+   "direction": "down",
+   "category": "FED",
+   "headline": "Fed tăng +25bp lên 4,00–4,25%; dot plot 2027 lên 4,625%, hawkish hơn kỳ vọng",
+   "body": "Fed tăng +25bp lên 4,00–4,25% (02:00 rạng sáng 10/12, bỏ phiếu 12–0 nhất trí, lần tăng thứ hai của 2026 sau tháng 9; họp báo của Chủ tịch Warsh lúc 02:30). Dot plot median 2027 lên 4,625% (từ 4,125%) — hàm ý còn 2 lần tăng nữa, hawkish hơn kỳ vọng. Fed tăng bất chấp email Trump đòi hạ lãi suất.",
+   "source": "FOMC"
+  },
   {
    "time_vn": "2026-12-09T23:07:00",
    "direction": "up",
