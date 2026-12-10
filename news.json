@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-10T20:26:00+07:00",
+ "updated_at": "2026-12-10T21:14:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-10T21:14:00",
+   "direction": "neutral",
+   "category": "TECH-AI",
+   "headline": "DeepSeek cân nhắc IPO định giá 250 tỷ USD, nhắm nộp hồ sơ trước 06/02/2027",
+   "body": "Reuters: DeepSeek nhắm niêm yết STAR Market Thượng Hải giữa 2027 ở định giá ~250 tỷ USD, gần gấp 3 mức ~90 tỷ USD tháng 10; định giá/lịch trình chưa chốt. ANT premarket vẫn tăng ~1,3–2% — áp lực cạnh tranh định giá AI với OpenAI/Anthropic, chưa phải trigger bán tháo NQ/QQQ tối nay.",
+   "source": "Reuters"
+  },
   {
    "time_vn": "2026-12-10T20:26:00",
    "direction": "volatile",
