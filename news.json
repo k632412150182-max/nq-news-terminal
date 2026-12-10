@@ -10,6 +10,14 @@
    "source": "ForexFactory feed"
   },
   {
+   "time_vn": "2026-12-10T20:26:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Nscale được Nvidia hậu thuẫn tạm dừng xây data center cho Anthropic vì chậm tài trợ",
+   "body": "Nscale tạm dừng xây dựng data center Monarch ở West Virginia phục vụ Anthropic, kỳ vọng đóng tài trợ vào Q1/2027 mới xây tiếp; hợp đồng cloud 44,6 tỷ USD có điều khoản Anthropic được chấm dứt phần bị chậm nếu Nscale không lo đủ vốn. Nasdaq 100 futures giảm khoảng 1,4–1,5% premarket.",
+   "source": "Barron's/CoinDesk"
+  },
+  {
    "time_vn": "2026-12-10T15:18:00",
    "direction": "down",
    "category": "FED",
