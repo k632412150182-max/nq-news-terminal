@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-10T21:22:00+07:00",
+ "updated_at": "2026-12-11T20:25:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-11T20:25:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Preview tối 11/12: không có sự kiện folder đỏ liên quan NQ/QQQ",
+   "body": "Tối nay không có sự kiện folder đỏ nào trong lịch ForexFactory liên quan NQ/QQQ. Ngày mai Thứ Bảy 12/12/2026 là cuối tuần, thị trường Mỹ đóng cửa theo lịch thường, không phải bank holiday phiên giao dịch cần báo trước.",
+   "source": "ForexFactory feed"
+  },
   {
    "time_vn": "2026-12-10T21:22:00",
    "direction": "neutral",
