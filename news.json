@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-11T21:03:00+07:00",
+ "updated_at": "2026-12-11T21:17:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-11T21:17:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Dell giảm ~5% premarket khi Nvidia đổi mô hình cung cấp AI cho regional cloud providers",
+   "body": "Nvidia sẽ tự giữ quyền sở hữu hạ tầng tính toán cho regional cloud providers thay vì bán chip qua hãng lắp server như Dell, phối hợp với chính phủ Mỹ để chặn chuyển hướng chip; cloud provider phải khai khách hàng cuối, xin giấy phép khi cần và chịu kiểm tra định kỳ. Sức ép trực tiếp lên mảng AI server của Dell và tâm lý nhóm AI infrastructure.",
+   "source": "Yahoo Finance/WSJ"
+  },
   {
    "time_vn": "2026-12-11T21:03:00",
    "direction": "down",
