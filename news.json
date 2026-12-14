@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-11T22:04:00+07:00",
+ "updated_at": "2026-12-14T20:43:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-14T20:43:00",
+   "direction": "volatile",
+   "category": "LỊCH",
+   "headline": "Preview tối 14/12: không folder đỏ, rủi ro chính là địa chính trị/dầu và Oracle sau đóng cửa",
+   "body": "Không có sự kiện folder đỏ nào tối nay theo lịch ForexFactory. Oracle báo cáo Q2 FY2027 sau đóng cửa Mỹ (khoảng 04:xx sáng 15/12 giờ VN, call 05:00; chỉ nằm trong lịch preview, không nhắc giữa đêm) — consensus doanh thu khoảng 21,3 tỷ USD (+33% y/y), EPS điều chỉnh khoảng 1,89 USD, điểm nóng là capex AI/backlog. Ngày mai 15/12 NYSE/Nasdaq mở cửa bình thường 09:30–16:00 ET, không bank holiday hay early close. Tổng quan: lịch vĩ mô trống nhưng headline địa chính trị xấu đi cuối tuần, thiên hướng biến động hai chiều, nghiêng áp lực xuống NQ đầu phiên nếu dầu giữ đà tăng.",
+   "source": "ForexFactory feed; Oracle IR"
+  },
   {
    "time_vn": "2026-12-11T22:04:00",
    "direction": "down",
