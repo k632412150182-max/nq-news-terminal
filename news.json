@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-14T20:43:00+07:00",
+ "updated_at": "2026-12-14T20:44:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-14T20:44:00",
+   "direction": "volatility",
+   "category": "LỊCH",
+   "headline": "Preview tối Thứ Hai 14/12: không folder đỏ, Oracle báo cáo sau đóng cửa",
+   "body": "Không có sự kiện folder đỏ nào tối Thứ Hai 14/12. Oracle (ORCL) báo cáo Q2 FY2027 sau đóng cửa Mỹ (~04:xx sáng 15/12 giờ VN, call 05:00) — chỉ nằm trong lịch preview, không nhắc giữa đêm; consensus doanh thu khoảng 21,3 tỷ USD (+33% y/y), EPS điều chỉnh khoảng 1,89 USD, điểm nóng là capex AI/backlog. Ngày mai 15/12 NYSE/Nasdaq mở cửa bình thường 09:30–16:00 ET, không bank holiday hay early close.",
+   "source": "ForexFactory feed"
+  },
   {
    "time_vn": "2026-12-14T20:43:00",
    "direction": "volatile",
