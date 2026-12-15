@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-14T20:44:00+07:00",
+ "updated_at": "2026-12-15T20:42:00+07:00",
  "items": [
+  {
+   "time_vn": "2026-12-15T20:42:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Preview tối 15/12: chỉ PPI + Core PPI 20:30, mai 16/12 giao dịch bình thường",
+   "body": "Folder đỏ duy nhất tối 15/12 là PPI + Core PPI m/m lúc 20:30 (Core PPI dự báo 0.2%, kỳ trước 0.3%; PPI m/m dự báo -0.1%, kỳ trước 0.3%), không có sự kiện đỏ sau nửa đêm. Ngày mai 16/12 thị trường Mỹ giao dịch bình thường; mốc nghỉ gần nhất là 24/12 đóng sớm 13:00 ET và 25/12 đóng cửa.",
+   "source": "ForexFactory feed + lịch NYSE/Nasdaq"
+  },
   {
    "time_vn": "2026-12-14T20:44:00",
    "direction": "volatility",
