@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T00:08:00+07:00",
+ "updated_at": "2026-12-16T00:16:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -8,6 +8,14 @@
    "headline": "Anthropic tăng ~1% premarket dù 303 triệu cổ phiếu hết lockup hôm nay",
    "body": "ANT giao dịch khoảng 124,50 USD premarket (đóng cửa Thứ Hai 123,21 USD) sau khi công bố thuê data centre 55 MW ở Sydney 15 năm, trị giá hơn 3 tỷ AUD (1,9 tỷ USD) của Macquarie Technology Group, cùng làn sóng khởi tạo coverage tích cực (Morgan Stanley chọn là top pick, Overweight, mục tiêu 175 USD; Goldman Sachs Buy, mục tiêu 164 USD). ANT sắp vào Nasdaq-100 trước giờ mở cửa 21/12, nên khả năng hấp thụ lượng cổ phiếu unlock hôm nay là điểm theo dõi cho NQ tối nay, dù unlock vẫn là rủi ro biến động.",
    "source": "Invezz / Barron's"
+  },
+  {
+   "time_vn": "2026-12-16T00:16:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Nvidia cho Amazon 364 ngày trả tiền chip AI hàng chục tỷ USD, Meta được 90 ngày",
+   "body": "FT ngày 15/12 (Reuters dẫn lại): Nvidia ký hợp đồng từ đầu năm cho Amazon 364 ngày thanh toán các lô GPU tiên tiến trị giá hàng chục tỷ USD, Meta được 90 ngày trong thỏa thuận riêng, trong khi Nvidia vẫn ghi nhận doanh thu năm 2026. Khoản phải thu của Nvidia hơn gấp đôi từ cuối tháng 1 đến cuối tháng 10, days sales outstanding tăng từ 51 lên 64 ngày — làm nóng lại nghi ngờ về chất lượng doanh thu và vendor financing trong AI buildout. Reuters chưa kiểm chứng độc lập, các bên chưa bình luận.",
+   "source": "FT/Reuters"
   },
   {
    "time_vn": "2026-12-16T00:08:00",
