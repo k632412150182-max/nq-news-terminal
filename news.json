@@ -10,6 +10,14 @@
    "source": "ForexFactory feed + lịch NYSE/Nasdaq"
   },
   {
+   "time_vn": "2026-12-15T20:42:00",
+   "direction": "down",
+   "category": "DATA",
+   "headline": "Core PPI m/m +0.4% gấp đôi dự báo 0.2%, PPI m/m -0.1% khớp dự báo",
+   "body": "Core PPI m/m thực tế +0.4% so với dự báo 0.2% (kỳ trước 0.3%), PPI m/m -0.1% khớp dự báo. PPI y/y 5.7% (dự báo 5.9%), Core y/y 4.9% (dự báo 5.1%). Hàng hoá -1.4% nhờ năng lượng -6.8% (xăng -15.6%) kéo headline xuống, nhưng dịch vụ +0.5% — áp lực lạm phát nền chưa hạ, bất lợi cho kỳ vọng Fed nới lỏng, thiên hướng đè NQ/QQQ đầu phiên.",
+   "source": "BLS / FXStreet / Reuters"
+  },
+  {
    "time_vn": "2026-12-14T20:44:00",
    "direction": "volatility",
    "category": "LỊCH",
