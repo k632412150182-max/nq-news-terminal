@@ -1,5 +1,5 @@
 {
- "updated_at": "21:19+07:00",
+ "updated_at": "2026-12-16T00:08:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -8,6 +8,14 @@
    "headline": "Anthropic tăng ~1% premarket dù 303 triệu cổ phiếu hết lockup hôm nay",
    "body": "ANT giao dịch khoảng 124,50 USD premarket (đóng cửa Thứ Hai 123,21 USD) sau khi công bố thuê data centre 55 MW ở Sydney 15 năm, trị giá hơn 3 tỷ AUD (1,9 tỷ USD) của Macquarie Technology Group, cùng làn sóng khởi tạo coverage tích cực (Morgan Stanley chọn là top pick, Overweight, mục tiêu 175 USD; Goldman Sachs Buy, mục tiêu 164 USD). ANT sắp vào Nasdaq-100 trước giờ mở cửa 21/12, nên khả năng hấp thụ lượng cổ phiếu unlock hôm nay là điểm theo dõi cho NQ tối nay, dù unlock vẫn là rủi ro biến động.",
    "source": "Invezz / Barron's"
+  },
+  {
+   "time_vn": "2026-12-16T00:08:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Nvidia ngừng giao thêm chip AI cho Trung Quốc, kể cả dòng tuân thủ export controls",
+   "body": "Nvidia báo khách Trung Quốc ngừng giao 4 dòng chip AI được phép bán theo quy định Mỹ (L20, RTX Pro 5000, RTX Pro 6000D) và hủy lô giao nhỏ tháng 12 của RTX Pro 5500; chưa rõ lý do/thời hạn. Doanh thu Trung Quốc/Hong Kong quý gần nhất 11,05 tỷ USD, NVDA giữa phiên -1,42% về ~121,86 USD.",
+   "source": "Reuters"
   },
   {
    "time_vn": "2026-12-15T20:42:00",
