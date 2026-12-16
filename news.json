@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T20:44:00+07:00",
+ "updated_at": "2026-12-16T22:16:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -8,6 +8,14 @@
    "headline": "Anthropic tăng ~1% premarket dù 303 triệu cổ phiếu hết lockup hôm nay",
    "body": "ANT giao dịch khoảng 124,50 USD premarket (đóng cửa Thứ Hai 123,21 USD) sau khi công bố thuê data centre 55 MW ở Sydney 15 năm, trị giá hơn 3 tỷ AUD (1,9 tỷ USD) của Macquarie Technology Group, cùng làn sóng khởi tạo coverage tích cực (Morgan Stanley chọn là top pick, Overweight, mục tiêu 175 USD; Goldman Sachs Buy, mục tiêu 164 USD). ANT sắp vào Nasdaq-100 trước giờ mở cửa 21/12, nên khả năng hấp thụ lượng cổ phiếu unlock hôm nay là điểm theo dõi cho NQ tối nay, dù unlock vẫn là rủi ro biến động.",
    "source": "Invezz / Barron's"
+  },
+  {
+   "time_vn": "2026-12-16T22:16:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "OpenAI gặp kháng cự từ ngân hàng khi xin mở rộng hạn mức tín dụng trước IPO",
+   "body": "Reuters dẫn 2 nguồn tin: OpenAI đã tiếp cận ngân hàng vài tuần gần đây để mở rộng revolving credit facility chưa sử dụng, khoảng 5,2 tỷ USD hồi tháng 3, nhưng một số ngân hàng lo tăng exposure khi nhà đầu tư thận trọng hơn với lộ trình lợi nhuận kéo dài. Đây là tín hiệu siết tài trợ AI mới, đè tâm lý nhóm Oracle/SoftBank/NVDA và NQ/QQQ tối nay.",
+   "source": "Reuters"
   },
   {
    "time_vn": "2026-12-16T20:44:00",
