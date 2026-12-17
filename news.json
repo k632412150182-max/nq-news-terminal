@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:09:00+07:00",
+ "updated_at": "2026-12-17T21:43:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -8,6 +8,14 @@
    "headline": "Anthropic tăng ~1% premarket dù 303 triệu cổ phiếu hết lockup hôm nay",
    "body": "ANT giao dịch khoảng 124,50 USD premarket (đóng cửa Thứ Hai 123,21 USD) sau khi công bố thuê data centre 55 MW ở Sydney 15 năm, trị giá hơn 3 tỷ AUD (1,9 tỷ USD) của Macquarie Technology Group, cùng làn sóng khởi tạo coverage tích cực (Morgan Stanley chọn là top pick, Overweight, mục tiêu 175 USD; Goldman Sachs Buy, mục tiêu 164 USD). ANT sắp vào Nasdaq-100 trước giờ mở cửa 21/12, nên khả năng hấp thụ lượng cổ phiếu unlock hôm nay là điểm theo dõi cho NQ tối nay, dù unlock vẫn là rủi ro biến động.",
    "source": "Invezz / Barron's"
+  },
+  {
+   "time_vn": "2026-12-17T21:43:00",
+   "direction": "volatile",
+   "category": "TECH-AI",
+   "headline": "Lutnick: Alice Huang và Kang Wei sắp bị truy tố trong vụ chip Nvidia–Megaspeed",
+   "body": "Tại phiên Senate Banking Committee tối 17/12, Bộ trưởng Thương mại Howard Lutnick nói theo những gì ông biết, Alice Huang — lãnh đạo Megaspeed, tâm điểm bê bối chip Nvidia sang Trung Quốc — và cộng sự Kang Wei dự kiến bị truy tố \"very, very soon\". DOJ chưa công bố cáo buộc chính thức nên đây vẫn là kỳ vọng của Lutnick, chưa phải bản cáo trạng đã nộp; tác động NVDA/NQ hai chiều vì vụ việc leo thang nhưng đối tượng truy tố là phía Megaspeed, không phải Jensen Huang/Nvidia.",
+   "source": "AP/WSJ/TechCrunch"
   },
   {
    "time_vn": "2026-12-17T21:09:00",
