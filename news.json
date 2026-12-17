@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T22:53:00+07:00",
+ "updated_at": "2026-12-17T23:23:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -8,6 +8,14 @@
    "headline": "Anthropic tăng ~1% premarket dù 303 triệu cổ phiếu hết lockup hôm nay",
    "body": "ANT giao dịch khoảng 124,50 USD premarket (đóng cửa Thứ Hai 123,21 USD) sau khi công bố thuê data centre 55 MW ở Sydney 15 năm, trị giá hơn 3 tỷ AUD (1,9 tỷ USD) của Macquarie Technology Group, cùng làn sóng khởi tạo coverage tích cực (Morgan Stanley chọn là top pick, Overweight, mục tiêu 175 USD; Goldman Sachs Buy, mục tiêu 164 USD). ANT sắp vào Nasdaq-100 trước giờ mở cửa 21/12, nên khả năng hấp thụ lượng cổ phiếu unlock hôm nay là điểm theo dõi cho NQ tối nay, dù unlock vẫn là rủi ro biến động.",
    "source": "Invezz / Barron's"
+  },
+  {
+   "time_vn": "2026-12-17T23:23:00",
+   "direction": "volatile",
+   "category": "TECH-AI",
+   "headline": "Lutnick: khoảng 127.000 chip Nvidia H200 đã được Mỹ cấp phép bán sang Trung Quốc",
+   "body": "Tại phiên Senate Banking Committee tối nay, Bộ trưởng Thương mại Howard Lutnick cho biết Nvidia được chính phủ Mỹ cấp phép bán 127.000 chip H200 cho doanh nghiệp Trung Quốc với điều kiện không dùng cho mục đích quân sự; ông cũng nói Jensen Huang từng nhắn rằng giấy phép khiến Nvidia mất 40 tỷ USD doanh số. Kênh bán hợp pháp vẫn mở nhưng áp lực lưỡng đảng siết kiểm soát xuất khẩu nóng thêm — NVDA/NQ dễ biến động hai chiều.",
+   "source": "Yahoo Finance/WSJ"
   },
   {
    "time_vn": "2026-12-17T22:53:00",
