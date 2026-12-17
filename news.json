@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T23:32:00+07:00",
+ "updated_at": "2026-12-17T20:25:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -8,6 +8,14 @@
    "headline": "Anthropic tăng ~1% premarket dù 303 triệu cổ phiếu hết lockup hôm nay",
    "body": "ANT giao dịch khoảng 124,50 USD premarket (đóng cửa Thứ Hai 123,21 USD) sau khi công bố thuê data centre 55 MW ở Sydney 15 năm, trị giá hơn 3 tỷ AUD (1,9 tỷ USD) của Macquarie Technology Group, cùng làn sóng khởi tạo coverage tích cực (Morgan Stanley chọn là top pick, Overweight, mục tiêu 175 USD; Goldman Sachs Buy, mục tiêu 164 USD). ANT sắp vào Nasdaq-100 trước giờ mở cửa 21/12, nên khả năng hấp thụ lượng cổ phiếu unlock hôm nay là điểm theo dõi cho NQ tối nay, dù unlock vẫn là rủi ro biến động.",
    "source": "Invezz / Barron's"
+  },
+  {
+   "time_vn": "2026-12-17T20:25:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Preview 17/12: không sự kiện folder đỏ tối nay, mai 18/12 thị trường Mỹ mở bình thường",
+   "body": "Tối nay không có sự kiện folder đỏ liên quan NQ/QQQ, không mốc nhắc T-5. Ngày mai Thứ Sáu 18/12 NYSE/Nasdaq giao dịch bình thường, không bank holiday; kỳ nghỉ gần nhất Christmas Eve 24/12 đóng sớm 13:00 ET, Christmas Day 25/12 đóng cửa.",
+   "source": "ForexFactory feed; lịch NYSE/Nasdaq/SIFMA"
   },
   {
    "time_vn": "2026-12-16T23:32:00",
