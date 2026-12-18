@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:32:00+07:00",
+ "updated_at": "2026-12-18T20:43:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -16,6 +16,14 @@
    "headline": "Preview tối 18/12: không có folder đỏ, NQ chờ catalyst",
    "body": "Tối nay không có sự kiện folder đỏ liên quan NQ/QQQ; ngày mai thứ Bảy là cuối tuần, không phải bank holiday. Bối cảnh: NVDA đã tăng khoảng 12% phiên 17/12 sau điều trần Lutnick, Qatar chỉ khẳng định tiếp tục trung gian Mỹ–Iran, chưa có đột phá hay leo thang mới tối nay.",
    "source": "ForexFactory feed + Reuters/Al Jazeera"
+  },
+  {
+   "time_vn": "2026-12-18T20:43:00",
+   "direction": "neutral",
+   "category": "TECH-AI",
+   "headline": "Reuters: Huawei nhắm hơn 2 triệu chip AI năm 2027 nhưng thiếu HBM",
+   "body": "Huawei yêu cầu một số khách tự lo HBM, đặt mục tiêu quy hoạch hơn 2 triệu chip AI năm 2027; Morgan Stanley ước HBM3E nội địa chỉ đủ cho khoảng 800.000 AI accelerator. Tham vọng giành thị phần của NVDA tăng nhưng nút thắt bộ nhớ giới hạn khả năng thay thế.",
+   "source": "Reuters / Tom's Hardware"
   },
   {
    "time_vn": "2026-12-18T20:32:00",
