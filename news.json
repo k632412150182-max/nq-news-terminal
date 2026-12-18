@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T23:23:00+07:00",
+ "updated_at": "20:25+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -8,6 +8,14 @@
    "headline": "Anthropic tăng ~1% premarket dù 303 triệu cổ phiếu hết lockup hôm nay",
    "body": "ANT giao dịch khoảng 124,50 USD premarket (đóng cửa Thứ Hai 123,21 USD) sau khi công bố thuê data centre 55 MW ở Sydney 15 năm, trị giá hơn 3 tỷ AUD (1,9 tỷ USD) của Macquarie Technology Group, cùng làn sóng khởi tạo coverage tích cực (Morgan Stanley chọn là top pick, Overweight, mục tiêu 175 USD; Goldman Sachs Buy, mục tiêu 164 USD). ANT sắp vào Nasdaq-100 trước giờ mở cửa 21/12, nên khả năng hấp thụ lượng cổ phiếu unlock hôm nay là điểm theo dõi cho NQ tối nay, dù unlock vẫn là rủi ro biến động.",
    "source": "Invezz / Barron's"
+  },
+  {
+   "time_vn": "20:25",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Preview tối 18/12: không có folder đỏ, NQ chờ catalyst",
+   "body": "Tối nay không có sự kiện folder đỏ liên quan NQ/QQQ; ngày mai thứ Bảy là cuối tuần, không phải bank holiday. Bối cảnh: NVDA đã tăng khoảng 12% phiên 17/12 sau điều trần Lutnick, Qatar chỉ khẳng định tiếp tục trung gian Mỹ–Iran, chưa có đột phá hay leo thang mới tối nay.",
+   "source": "ForexFactory feed + Reuters/Al Jazeera"
   },
   {
    "time_vn": "2026-12-17T23:23:00",
