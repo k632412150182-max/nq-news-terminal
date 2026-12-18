@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:25:00+07:00",
+ "updated_at": "2026-12-18T20:32:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -16,6 +16,14 @@
    "headline": "Preview tối 18/12: không có folder đỏ, NQ chờ catalyst",
    "body": "Tối nay không có sự kiện folder đỏ liên quan NQ/QQQ; ngày mai thứ Bảy là cuối tuần, không phải bank holiday. Bối cảnh: NVDA đã tăng khoảng 12% phiên 17/12 sau điều trần Lutnick, Qatar chỉ khẳng định tiếp tục trung gian Mỹ–Iran, chưa có đột phá hay leo thang mới tối nay.",
    "source": "ForexFactory feed + Reuters/Al Jazeera"
+  },
+  {
+   "time_vn": "2026-12-18T20:32:00",
+   "direction": "down",
+   "category": "EARNINGS",
+   "headline": "Micron kỷ lục vẫn chưa đủ — MU giảm 5–6% premarket, kéo NQ xuống",
+   "body": "Fiscal Q1 doanh thu 63,61 tỷ USD và EPS 39,93 USD đều vượt dự báo, nhưng guidance fiscal Q2 khoảng 68 tỷ USD chỉ nhỉnh hơn đồng thuận và dưới kỳ vọng trên 70 tỷ USD; Micron cảnh báo kiểm soát xuất khẩu, nhu cầu Trung Quốc yếu và quy định data center. MU giảm 5,3–6% premarket, Nasdaq-100 E-minis -0,25% lúc 18:38 giờ VN.",
+   "source": "Nasdaq/Reuters/CNBC"
   },
   {
    "time_vn": "2026-12-18T20:25:00",
