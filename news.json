@@ -1,5 +1,5 @@
 {
- "updated_at": "20:25+07:00",
+ "updated_at": "2026-12-18T20:25:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -16,6 +16,14 @@
    "headline": "Preview tối 18/12: không có folder đỏ, NQ chờ catalyst",
    "body": "Tối nay không có sự kiện folder đỏ liên quan NQ/QQQ; ngày mai thứ Bảy là cuối tuần, không phải bank holiday. Bối cảnh: NVDA đã tăng khoảng 12% phiên 17/12 sau điều trần Lutnick, Qatar chỉ khẳng định tiếp tục trung gian Mỹ–Iran, chưa có đột phá hay leo thang mới tối nay.",
    "source": "ForexFactory feed + Reuters/Al Jazeera"
+  },
+  {
+   "time_vn": "2026-12-18T20:25:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Preview 18/12: không sự kiện folder đỏ tối nay, hướng trung tính chờ catalyst",
+   "body": "Tối nay không có sự kiện folder đỏ liên quan NQ/QQQ; ngày mai thứ Bảy 19/12 là cuối tuần, không phải bank holiday. NVDA tăng khoảng 12% phiên thứ Năm 17/12 (đóng cửa 137,77 USD, Nasdaq +4,14%) sau phiên điều trần Lutnick. Qatar khẳng định tiếp tục trung gian Mỹ–Iran, Iran nói chưa có đàm phán nghiêm túc — chưa đột phá, chưa leo thang mới.",
+   "source": "ForexFactory feed"
   },
   {
    "time_vn": "2026-12-17T23:23:00",
