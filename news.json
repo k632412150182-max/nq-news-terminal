@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T21:27:00+07:00",
+ "updated_at": "2026-12-21T22:00:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -32,6 +32,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-21T22:00:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Anthropic (ANT) giảm 9,6% trong ngày đầu vào Nasdaq-100",
+   "body": "ANT khoảng 140,15 USD lúc 09:57 ET (21:57 giờ VN), giảm 9,6% so với đóng cửa kỷ lục 155,07 USD hôm thứ Sáu, sâu hơn nhiều mức giảm 1,8% premarket. Tỷ trọng dự kiến trong Nasdaq-100 khoảng 2,78%, riêng mã này kéo khoảng 0,27 điểm phần trăm khỏi chỉ số, dù nhu cầu mua thụ động ước tính khoảng 12,8 tỷ USD theo J.P. Morgan. Chưa có tin công ty riêng được xác nhận; nhiều khả năng chốt lời sau chuỗi 6 phiên tăng khoảng 33% khi lực mua chỉ số phai dần.",
+   "source": "Finnhub/Reuters"
   },
   {
    "time_vn": "2026-12-21T21:27:00",
