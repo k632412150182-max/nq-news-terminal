@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T20:28:00+07:00",
+ "updated_at": "2026-12-21T20:52:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -32,6 +32,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-21T20:52:00",
+   "direction": "neutral",
+   "category": "TECH-AI",
+   "headline": "OpenAI và Anthropic chào bán quyền truy cập model frontier chưa phát hành, một số deal đàm phán ở mức chín chữ số",
+   "body": "Axios cho biết một số cuộc đàm phán đối tác của OpenAI/Anthropic liên quan deal nine-figure (từ 100 triệu USD trở lên), cấu trúc riêng theo đối tác/mức dùng; một số doanh nghiệp coi lời chào là mang tính ép buộc vì sợ đối thủ trả tiền lấy quyền truy cập. OpenAI đồng thời triển khai Voyager — chương trình giới hạn cho nhóm nhỏ đối tác doanh nghiệp/nghiên cứu được thẩm định truy cập GPT-Ada (model chưa phát hành công khai/cho thuê bao) và các model nội bộ sớm. Giá/điều khoản chưa công bố, chưa có deal ký kết hay đối tác được nêu tên. Tin hai chiều cho NQ/QQQ: kênh doanh thu giá trị cao mới cho Anthropic (vừa vào Nasdaq-100 hôm nay) và OpenAI, nhưng cũng là chi phí/áp lực cạnh tranh cho khách hàng mega-cap.",
+   "source": "Axios/Bloomberg/OpenAI"
   },
   {
    "time_vn": "2026-12-21T20:29:00",
