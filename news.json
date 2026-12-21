@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T08:21:00+07:00",
+ "updated_at": "20:25+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -16,6 +16,14 @@
    "headline": "Preview tối 18/12: không có folder đỏ, NQ chờ catalyst",
    "body": "Tối nay không có sự kiện folder đỏ liên quan NQ/QQQ; ngày mai thứ Bảy là cuối tuần, không phải bank holiday. Bối cảnh: NVDA đã tăng khoảng 12% phiên 17/12 sau điều trần Lutnick, Qatar chỉ khẳng định tiếp tục trung gian Mỹ–Iran, chưa có đột phá hay leo thang mới tối nay.",
    "source": "ForexFactory feed + Reuters/Al Jazeera"
+  },
+  {
+   "time_vn": "20:25",
+   "direction": "volatile",
+   "category": "LỊCH",
+   "headline": "Preview tối 21/12: không có sự kiện folder đỏ, rủi ro địa chính trị cuối tuần là biến số chính",
+   "body": "Lịch ForexFactory tối nay không có sự kiện folder đỏ liên quan NQ/QQQ. Ngày mai 22/12 thị trường Mỹ giao dịch bình thường; 24/12 đóng cửa sớm 13:00 ET, 25/12 đóng cửa cả ngày. Tổng kết hướng chung: biến động hai chiều, thiên xuống nếu dầu/risk-off leo thang.",
+   "source": "ForexFactory feed"
   },
   {
    "time_vn": "2026-12-21T08:21:00",
