@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:43:00+07:00",
+ "updated_at": "2026-12-21T08:21:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -16,6 +16,14 @@
    "headline": "Preview tối 18/12: không có folder đỏ, NQ chờ catalyst",
    "body": "Tối nay không có sự kiện folder đỏ liên quan NQ/QQQ; ngày mai thứ Bảy là cuối tuần, không phải bank holiday. Bối cảnh: NVDA đã tăng khoảng 12% phiên 17/12 sau điều trần Lutnick, Qatar chỉ khẳng định tiếp tục trung gian Mỹ–Iran, chưa có đột phá hay leo thang mới tối nay.",
    "source": "ForexFactory feed + Reuters/Al Jazeera"
+  },
+  {
+   "time_vn": "2026-12-21T08:21:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Tuần 21–25/12: ANT vào Nasdaq-100 tối nay sau khi passive flow đã xong thứ Sáu; cụm đỏ duy nhất thứ Tư 23/12 20:30",
+   "body": "ANT chính thức vào Nasdaq-100 trước giờ mở cửa Mỹ thứ Hai 21/12, sau khi đóng cửa thứ Sáu 18/12 ở mức kỷ lục khoảng 155 USD (+12,78%, vốn hóa trên 2 nghìn tỷ USD). Lực mua bắt buộc của quỹ chỉ số về cơ bản đã hoàn tất ở phiên thứ Sáu, trọng số khởi điểm ước tính dưới 1% tới khoảng 2,4% vì free float thấp — tối nay là bài kiểm tra nhu cầu thật sau passive flow. Cụm folder đỏ duy nhất của tuần: thứ Tư 23/12 20:30 giờ VN (GDP Q3 bản thứ ba + PCE + durable goods + jobless claims cùng một phút). Thứ Năm 24/12 CME đóng sớm 13:15 ET, thứ Sáu 25/12 nghỉ hẳn.",
+   "source": "BBN Times; email FFN 20/12"
   },
   {
    "time_vn": "2026-12-18T20:43:00",
