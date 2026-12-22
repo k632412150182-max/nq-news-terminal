@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:25:00+07:00",
+ "updated_at": "2026-12-22T20:26:00+07:00",
  "items": [
   {
    "time_vn": "21:19",
@@ -32,6 +32,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-22T20:26:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Quốc hội Mỹ thông qua gói siết xuất khẩu chip AI, chờ Trump ký",
+   "body": "Hạ viện thông qua Export Controls Modernization Act 331-0 ngày 21/12 sau khi Thượng viện thông qua nhất trí, gói AI Overwatch + Chip Security + MATCH nay lên bàn Trump; Nhà Trắng chưa nói sẽ ký hay phủ quyết. Nếu thành luật sẽ siết thêm đường bán chip AI cấp Blackwell của NVDA/AMD sang Trung Quốc ít nhất 18 tháng và bắt gắn cơ chế theo dõi chip.",
+   "source": "Bloomberg/Al Jazeera/Nextgov"
   },
   {
    "time_vn": "2026-12-22T20:25:00",
