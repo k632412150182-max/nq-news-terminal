@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-22T21:13:00+07:00",
+ "updated_at": "21:38+07:00",
  "items": [
+  {
+   "time_vn": "21:38",
+   "direction": "volatile",
+   "category": "TECH-AI",
+   "headline": "Intel nhận cam kết mua hơn 2 triệu chip AI Crescent Island từ ByteDance/Alibaba/Tencent, trị giá 16–22 tỷ USD, khi NVDA đình chỉ giao chip sang Trung Quốc",
+   "body": "Reuters hôm nay: cam kết chưa phải đơn hàng chính thức, sản xuất hàng loạt dự kiến Q2/2027, giá 8.000–11.000 USD/chip so với khoảng 11.400 USD của RTX Pro 5500. INTC vẫn giảm đầu phiên vì gói siết xuất khẩu chip chờ Trump ký có thể chặn cả cơ hội này — hai chiều cho NQ: INTC hưởng lợi, NVDA mất thị phần Trung Quốc.",
+   "source": "Reuters qua Yahoo Finance"
+  },
   {
    "time_vn": "21:19",
    "direction": "up",
