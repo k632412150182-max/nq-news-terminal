@@ -58,6 +58,14 @@
    "source": "NBC News / WSJ / Bloomberg"
   },
   {
+   "time_vn": "2026-12-28T20:25:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Singapore chính thức buộc tội Megaspeed vụ 576 server Nvidia trị giá 161,8 triệu USD",
+   "body": "Singapore đã nộp 2 cáo buộc với Megaspeed: thông đồng chuyển 512 server Dell H800 trị giá 142,8 triệu USD và 64 server Asus H800 trị giá 19,04 triệu USD cho Superphi; phiên tòa hoãn tới 22/02. Đây là nơi đầu tiên truy tố hình sự Megaspeed, cáo buộc nhắm vào công ty chứ chưa phải Nvidia, nhưng làm tăng áp lực pháp lý quanh NVDA và kiểm soát xuất khẩu chip.",
+   "source": "TODAY.com / CNN / Cảnh sát Singapore"
+  },
+  {
    "time_vn": "2026-12-25T20:27:00",
    "direction": "neutral",
    "category": "LỊCH",
