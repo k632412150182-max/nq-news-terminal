@@ -50,6 +50,14 @@
    "source": "ForexFactory / NYSE-Nasdaq"
   },
   {
+   "time_vn": "2026-12-28T20:25:00",
+   "direction": "down",
+   "category": "ĐỊA CHÍNH TRỊ",
+   "headline": "Mỹ tấn công Cuba, Nasdaq-100 futures giảm khoảng 1%",
+   "body": "Trump cho biết Mỹ tấn công lúc 02:00 ET (14:00 giờ VN), phá cơ sở quân sự và xưởng đóng tàu hải quân ở cảng Havana nhằm loại bỏ chương trình drone/tên lửa của Cuba, cảnh báo đánh mạnh hơn nếu Cuba trả đũa. Nga và Iran lên án vụ tấn công; Nasdaq-100 futures sáng nay giảm khoảng 1–1,2% (một phần còn do luật siết xuất khẩu chip), risk-off đầu phiên và cần canh phản ứng của Cuba.",
+   "source": "NBC News / WSJ / Bloomberg"
+  },
+  {
    "time_vn": "2026-12-25T20:27:00",
    "direction": "neutral",
    "category": "LỊCH",
