@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T20:25:00+07:00",
+ "updated_at": "20:36+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -16,6 +16,14 @@
    "headline": "Anthropic tăng ~1% premarket dù 303 triệu cổ phiếu hết lockup hôm nay",
    "body": "ANT giao dịch khoảng 124,50 USD premarket (đóng cửa Thứ Hai 123,21 USD) sau khi công bố thuê data centre 55 MW ở Sydney 15 năm, trị giá hơn 3 tỷ AUD (1,9 tỷ USD) của Macquarie Technology Group, cùng làn sóng khởi tạo coverage tích cực (Morgan Stanley chọn là top pick, Overweight, mục tiêu 175 USD; Goldman Sachs Buy, mục tiêu 164 USD). ANT sắp vào Nasdaq-100 trước giờ mở cửa 21/12, nên khả năng hấp thụ lượng cổ phiếu unlock hôm nay là điểm theo dõi cho NQ tối nay, dù unlock vẫn là rủi ro biến động.",
    "source": "Invezz / Barron's"
+  },
+  {
+   "time_vn": "20:36",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Luật siết xuất khẩu chip AI sẽ thành luật ngày 01/01 dù Trump không ký, NVDA premarket giảm khoảng 2–3%",
+   "body": "Trump ngày 27/12 đảo ngược tuyên bố 24/12: không ký Export Controls Modernization Act nhưng cũng không phủ quyết, nên luật dự kiến tự thành luật ngày 01/01, chặn chip AI mạnh nhất như Blackwell sang Trung Quốc và bắt theo dõi chip xuất khẩu. Trung Quốc thứ Hai nhắc lại sẽ đáp trả nếu luật được triển khai, chưa nêu biện pháp cụ thể; NVDA premarket giảm khoảng 2–3%, SMH -1,9% lúc 06:34 ET — driver giảm riêng cho nhóm chip/NQ tối nay, cộng thêm vụ Cuba đã báo.",
+   "source": "CNN/Reuters/WSJ/Straits Times"
   },
   {
    "time_vn": "20:25",
