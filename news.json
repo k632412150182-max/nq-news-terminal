@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:29:00+07:00",
+ "updated_at": "2026-12-29T22:54:00+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -48,6 +48,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-29T22:54:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Google bị đánh cắp code Gemini 4 Hydrogen và Gemini 4 Carbon, Alphabet nộp 8-K sự cố an ninh trọng yếu",
+   "body": "Alphabet công bố hôm nay: kẻ tấn công ngày 24–25/12 khai thác lỗ hổng liên quan credential nhân viên, vào môi trường cloud testing độc lập và copy code của Gemini 4 Hydrogen + Gemini 4 Carbon (2 model đã phổ biến rộng). Google nói đã chặn truy cập, không dấu hiệu model bị can thiệp hay dữ liệu khách hàng/người dùng/training bị truy cập, không thấy model chưa phát hành bị chạm tới, sản phẩm vận hành bình thường. GOOGL quanh 286,75 USD lúc 22:52 giờ VN, giảm khoảng 1,2% so với đóng cửa thứ Hai 290,16 USD — áp lực lên mega-cap AI/NQ, nhưng phạm vi bị giới hạn giúp hạn chế đà bán.",
+   "source": "Google / Alphabet Form 8-K, Reuters"
   },
   {
    "time_vn": "2026-12-29T20:29:00",
@@ -1592,14 +1600,6 @@
    "headline": "Nvidia vượt kỳ vọng: doanh thu Q3 115,8 tỷ USD, EPS 2,68 USD; hướng dẫn Q4 130 tỷ USD",
    "body": "Doanh thu Q3 115,84 tỷ USD (dự báo ~109,1), EPS 2,68 (dự báo ~2,47), Data Center 107,6 tỷ (+110%); hướng dẫn Q4 130 tỷ (dự báo ~125,3). NVDA +2–3% premarket, NQ futures tăng theo.",
    "source": "Company report"
-  },
-  {
-   "time_vn": "2026-11-18T21:34:00",
-   "direction": "down",
-   "category": "ĐỊA CHÍNH TRỊ",
-   "headline": "Đòn đánh của Iran lan sang Kuwait; tàu dầu ADNOC bị đánh trúng ở Hormuz",
-   "body": "Iran nhắm căn cứ Mỹ Ali Al Salem (Kuwait), Bahrain chặn thêm đợt tấn công; tàu ADNOC ở Hormuz bị tấn công (11 bị thương, 1 mất tích). Brent ~92 USD, chưa bật mạnh.",
-   "source": "Turtle Hub News"
   }
  ]
 }
