@@ -66,6 +66,14 @@
    "source": "UKMTO/Reuters"
   },
   {
+   "time_vn": "2026-12-29T20:27:00",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "NHTSA mở rộng điều tra tay nắm cửa điện tử Tesla lên 3,7 triệu xe",
+   "body": "Cơ quan an toàn ô tô Mỹ nâng điều tra tay nắm cửa điện tử Tesla từ đánh giá sơ bộ (174.000 xe Model Y 2021) lên engineering analysis, bao phủ khoảng 3,7 triệu xe Model S/X/3/Y và Cybertruck sau 34 khiếu nại, 29 vụ cáo buộc người bị kẹt trong xe; nếu kết luận có lỗi an toàn, bước tiếp theo có thể là yêu cầu recall — áp lực riêng lên TSLA, chưa phải recall.",
+   "source": "Reuters/NHTSA"
+  },
+  {
    "time_vn": "2026-12-28T21:15:00",
    "direction": "down",
    "category": "TECH-AI",
@@ -1592,14 +1600,6 @@
    "headline": "Biên bản FOMC công bố 02:00 giờ VN — sự kiện đỏ duy nhất tối nay",
    "body": "Biên bản FOMC là sự kiện đỏ duy nhất tối 18/11; rơi vào 00:00–04:00 nên chỉ nằm trong lịch preview, không nhắc giữa đêm.",
    "source": "ForexFactory Calendar"
-  },
-  {
-   "time_vn": "2026-11-17T21:34:00",
-   "direction": "down",
-   "category": "FED",
-   "headline": "Musalem của Fed: cần tăng lãi suất thêm 4 lần nữa",
-   "body": "Chủ tịch Fed St. Louis Musalem (CNBC) cho rằng cần tăng lãi suất thêm 4 lần nữa — củng cố cược Fed diều hâu, USD mạnh, áp lực lên NQ.",
-   "source": "CNBC"
   }
  ]
 }
