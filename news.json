@@ -58,6 +58,14 @@
    "source": "ForexFactory feed; NYSE/Nasdaq calendar"
   },
   {
+   "time_vn": "2026-12-29T20:27:00",
+   "direction": "volatile",
+   "category": "ĐỊA CHÍNH TRỊ",
+   "headline": "Vật thể lạ phát nổ cạnh tàu chở dầu ngoài khơi Iraq, thêm 2 tàu trúng đòn ở Hormuz",
+   "body": "UKMTO: hôm nay một vật thể không xác định phát nổ sát mạn tàu chở dầu cách Al Faw (Iraq) 42 hải lý về phía nam, chưa ghi nhận thiệt hại/thương vong. Trước đó thứ Hai 28/12, 2 tàu bị vật thể lạ đánh trúng khi qua Hormuz gần Oman (1 thuyền viên bị thương ở vụ Kumzar, vụ Khasab thủy thủ đoàn an toàn) — chuỗi tấn công tàu qua tuyến dầu Hormuz tiếp diễn, rủi ro dầu và tâm lý risk-off cho NQ/QQQ đầu phiên.",
+   "source": "UKMTO/Reuters"
+  },
+  {
    "time_vn": "2026-12-28T21:15:00",
    "direction": "down",
    "category": "TECH-AI",
@@ -1592,14 +1600,6 @@
    "headline": "Musalem của Fed: cần tăng lãi suất thêm 4 lần nữa",
    "body": "Chủ tịch Fed St. Louis Musalem (CNBC) cho rằng cần tăng lãi suất thêm 4 lần nữa — củng cố cược Fed diều hâu, USD mạnh, áp lực lên NQ.",
    "source": "CNBC"
-  },
-  {
-   "time_vn": "2026-11-17T21:06:00",
-   "direction": "down",
-   "category": "DATA",
-   "headline": "Doanh số bán lẻ Mỹ vượt dự báo: lõi +0,6% so với dự báo +0,4%",
-   "body": "Core Retail Sales +0,6% (dự báo +0,4%), toàn phần +0,2% (dự báo +0,1%) — tiêu dùng khỏe hơn dự báo, củng cố kịch bản Fed giữ lãi cao, áp lực lên NQ.",
-   "source": "US Census / Turtle Hub"
   }
  ]
 }
