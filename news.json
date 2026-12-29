@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:27:00+07:00",
+ "updated_at": "2026-12-29T20:29:00+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -48,6 +48,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-29T20:29:00",
+   "direction": "neutral",
+   "category": "TECH-AI",
+   "headline": "Musk phủ nhận SpaceX được giảm giá chip Nvidia",
+   "body": "Musk nói trên X SpaceX trả cùng giá như mọi khách hàng và Nvidia rất nghiêm về tính nhất quán giá, đáp lại báo cáo NYT 23/12 rằng SpaceX được giảm giá/ưu tiên trong kế hoạch mua khoảng 250 tỷ USD chip năm 2027 (chưa xác nhận là hợp đồng đã ký). Phát biểu làm dịu lo ngại biên lợi nhuận NVDA nhưng chưa chạm tới rebates/ưu tiên giao hàng, nên hướng NQ/QQQ trung tính.",
+   "source": "Invezz / Musk trên X; NYT 23/12 qua Reuters"
   },
   {
    "time_vn": "2026-12-29T20:27:00",
@@ -1592,14 +1600,6 @@
    "headline": "Đòn đánh của Iran lan sang Kuwait; tàu dầu ADNOC bị đánh trúng ở Hormuz",
    "body": "Iran nhắm căn cứ Mỹ Ali Al Salem (Kuwait), Bahrain chặn thêm đợt tấn công; tàu ADNOC ở Hormuz bị tấn công (11 bị thương, 1 mất tích). Brent ~92 USD, chưa bật mạnh.",
    "source": "Turtle Hub News"
-  },
-  {
-   "time_vn": "2026-11-18T20:29:00",
-   "direction": "volatile",
-   "category": "FOLDER ĐỎ",
-   "headline": "Biên bản FOMC công bố 02:00 giờ VN — sự kiện đỏ duy nhất tối nay",
-   "body": "Biên bản FOMC là sự kiện đỏ duy nhất tối 18/11; rơi vào 00:00–04:00 nên chỉ nằm trong lịch preview, không nhắc giữa đêm.",
-   "source": "ForexFactory Calendar"
   }
  ]
 }
