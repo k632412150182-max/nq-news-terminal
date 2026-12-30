@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T22:54:00+07:00",
+ "updated_at": "2026-12-30T20:25:00+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -48,6 +48,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-30T20:25:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Preview tối 30/12: chỉ có biên bản FOMC 02:00 rạng 31/12, mai cổ phiếu Mỹ trade đủ phiên",
+   "body": "Folder đỏ tối nay chỉ có FOMC Meeting Minutes lúc 02:00 ngày 31/12 giờ VN (sau nửa đêm, chỉ nằm trong lịch báo, không nhắc giữa đêm); biên bản có thể làm NQ/QQQ biến động hai chiều nếu giọng về lộ trình lãi suất lệch kỳ vọng. Ngày mai 31/12 NYSE/Nasdaq trade đủ phiên 9:30–16:00 ET, chỉ trái phiếu đóng sớm 14:00 ET theo SIFMA.",
+   "source": "ForexFactory feed; NYSE/Nasdaq/SIFMA"
   },
   {
    "time_vn": "2026-12-29T22:54:00",
@@ -1592,14 +1600,6 @@
    "headline": "SEC điều tra công bố thông tin của Nvidia; ủy ban Hạ viện yêu cầu báo cáo",
    "body": "WSJ: SEC điều tra liệu công bố của Nvidia có gây hiểu lầm nhà đầu tư; Ủy ban Năng lượng & Thương mại Hạ viện yêu cầu CEO tạm quyền Colette Kress báo cáo về xuất khẩu chip. NVDA trả lại hết mức tăng premarket.",
    "source": "WSJ"
-  },
-  {
-   "time_vn": "2026-11-18T21:34:00",
-   "direction": "up",
-   "category": "EARNINGS",
-   "headline": "Nvidia vượt kỳ vọng: doanh thu Q3 115,8 tỷ USD, EPS 2,68 USD; hướng dẫn Q4 130 tỷ USD",
-   "body": "Doanh thu Q3 115,84 tỷ USD (dự báo ~109,1), EPS 2,68 (dự báo ~2,47), Data Center 107,6 tỷ (+110%); hướng dẫn Q4 130 tỷ (dự báo ~125,3). NVDA +2–3% premarket, NQ futures tăng theo.",
-   "source": "Company report"
   }
  ]
 }
