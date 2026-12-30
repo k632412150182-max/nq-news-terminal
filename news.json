@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T20:25:00+07:00",
+ "updated_at": "2026-12-30T20:27:00+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -48,6 +48,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-30T20:27:00",
+   "direction": "volatile",
+   "category": "TECH-AI",
+   "headline": "Oracle vay Broadcom tối đa 15,7 tỷ USD mua chip Jalapeño của OpenAI rồi cho thuê lại",
+   "body": "The Information đưa tin Oracle vay Broadcom tối đa 15,7 tỷ USD để mua chip Jalapeño của OpenAI rồi cho thuê lại: khoản delayed-draw lãi cố định 5,5%, rút tới 29/03/2029, trả trong 5 năm mỗi đợt, thế chấp ưu tiên đầu bằng thiết bị, chưa rút đồng nào tính tới 30/11. Hồ sơ của Oracle và Broadcom khớp số tiền/điều khoản nhưng không nêu tên đối tác/chip; Reuters chưa kiểm chứng độc lập. Cấu trúc circular financing AI này đè tâm lý AVGO/ORCL nhưng đồng thời khóa nguồn vốn cho Jalapeño — hướng hai chiều.",
+   "source": "The Information / Reuters / CNBC"
   },
   {
    "time_vn": "2026-12-30T20:25:00",
@@ -1592,14 +1600,6 @@
    "headline": "Waller của Fed: 'Phải tăng 50 điểm cơ bản trong tháng 12'",
    "body": "Waller (CNBC) kêu gọi tăng 50 điểm cơ bản ngay tháng 12, có thể tổng cộng 100 điểm trở lên; viện 3 tháng liên tiếp core CPI +0,3%. Lợi suất ngắn hạn nhảy lên sau phát biểu.",
    "source": "CNBC"
-  },
-  {
-   "time_vn": "2026-11-18T23:05:00",
-   "direction": "volatile",
-   "category": "TECH-AI",
-   "headline": "SEC điều tra công bố thông tin của Nvidia; ủy ban Hạ viện yêu cầu báo cáo",
-   "body": "WSJ: SEC điều tra liệu công bố của Nvidia có gây hiểu lầm nhà đầu tư; Ủy ban Năng lượng & Thương mại Hạ viện yêu cầu CEO tạm quyền Colette Kress báo cáo về xuất khẩu chip. NVDA trả lại hết mức tăng premarket.",
-   "source": "WSJ"
   }
  ]
 }
