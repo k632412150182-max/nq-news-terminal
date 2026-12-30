@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T20:27:00+07:00",
+ "updated_at": "2026-12-30T20:41:00+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -48,6 +48,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-30T20:41:00",
+   "direction": "volatile",
+   "category": "TECH-AI",
+   "headline": "Google kỳ vọng sản xuất chip AI ngang Nvidia trong 2027, nhà phân phối Nvidia ghi nhận hủy đơn nhiều hơn",
+   "body": "Reuters 29/12: Google kỳ vọng sản lượng TPU tại TSMC/các foundry năm 2027 xấp xỉ Nvidia (chưa xác nhận chính thức), Meta thuê phần lớn công suất TPU 2027 của Crux AI; một số nhà phân phối Nvidia ghi nhận khách hủy đơn nhiều hơn, tác động ngắn hạn có thể hạn chế. Đè NVDA nhưng hỗ trợ GOOGL/META.",
+   "source": "Reuters"
   },
   {
    "time_vn": "2026-12-30T20:27:00",
@@ -1592,14 +1600,6 @@
    "headline": "Tối nay không có sự kiện folder đỏ của Mỹ; thứ Sáu 20/11 giao dịch bình thường",
    "body": "Preview đầu tối: tối T5 19/11 không có sự kiện folder đỏ nào ảnh hưởng NQ/QQQ; ngày mai T6 20/11 thị trường Mỹ giao dịch bình thường, không bank holiday.",
    "source": "ForexFactory Calendar"
-  },
-  {
-   "time_vn": "2026-11-18T23:05:00",
-   "direction": "down",
-   "category": "FED",
-   "headline": "Waller của Fed: 'Phải tăng 50 điểm cơ bản trong tháng 12'",
-   "body": "Waller (CNBC) kêu gọi tăng 50 điểm cơ bản ngay tháng 12, có thể tổng cộng 100 điểm trở lên; viện 3 tháng liên tiếp core CPI +0,3%. Lợi suất ngắn hạn nhảy lên sau phát biểu.",
-   "source": "CNBC"
   }
  ]
 }
