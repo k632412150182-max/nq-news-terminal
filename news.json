@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:29:00+07:00",
+ "updated_at": "2026-12-31T20:30:00+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -48,6 +48,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-31T20:30:00",
+   "direction": "down",
+   "category": "ĐỊA CHÍNH TRỊ",
+   "headline": "Mỹ áp thuế 15% đồng tinh luyện nhập khẩu từ 01/01/2027, tăng 30% từ 2028",
+   "body": "Tuyên bố Section 232 ký tối 30/12 giờ Mỹ, cộng thêm các thuế hiện hành; đồng New York có lúc +18%, London có lúc +9,02% trước khi hạ nhiệt. Chi phí đầu vào data center/EV/phần cứng tăng, thêm áp lực lạm phát/tariff lên NQ/QQQ trong phiên cổ phiếu Mỹ đầu tiên sau công bố.",
+   "source": "White House/Reuters"
   },
   {
    "time_vn": "2026-12-31T20:29:00",
@@ -1592,14 +1600,6 @@
    "headline": "IRGC: 5 tàu dầu trúng thủy lôi ở Hormuz *chưa kiểm chứng*",
    "body": "Iran tuyên bố tổng cộng 5 tàu chở dầu trúng thủy lôi ở phía nam eo biển Hormuz, đang cháy và bị bỏ lại. Cả hai tuyên bố chưa được kiểm chứng độc lập; theo dõi giá dầu.",
    "source": "IRNA/CGTN"
-  },
-  {
-   "time_vn": "2026-11-19T21:34:00",
-   "direction": "down",
-   "category": "ĐỊA CHÍNH TRỊ",
-   "headline": "Nhà Trắng yêu cầu Lầu Năm Góc mô phỏng phản ứng của Iran trước các đòn không kích của Mỹ",
-   "body": "Axios: Nhà Trắng yêu cầu Lầu Năm Góc và tình báo đánh giá Iran đáp trả ra sao với từng kịch bản không kích; Trump vẫn cân nhắc chiến dịch chung với Israel. Chưa có dấu hiệu không kích sắp xảy ra.",
-   "source": "Axios"
   }
  ]
 }
