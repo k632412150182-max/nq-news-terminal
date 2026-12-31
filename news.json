@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:27:00+07:00",
+ "updated_at": "2026-12-31T20:29:00+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -48,6 +48,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-31T20:29:00",
+   "direction": "down",
+   "category": "ĐỊA CHÍNH TRỊ",
+   "headline": "Trump cân nhắc nối lại không kích lớn vào Iran, dầu Brent/WTI tăng khoảng 6%",
+   "body": "NYT/Axios: Trump họp đội an ninh quốc gia tối 30/12 tại Mar-a-Lago, chưa quyết định cuối, quy mô/thời điểm chưa rõ; Iran nói lực lượng \"loaded and locked\" và dọa đáp trả đau đớn. Brent khoảng 89,5 USD (+6,2%), WTI khoảng 81,1 USD (+6,2%) trong ngày, Nasdaq-100 futures khoảng -0,5% sáng Mỹ — risk-off cộng cú sốc dầu đè NQ/QQQ phiên cuối năm.",
+   "source": "NYT/Axios/Reuters"
   },
   {
    "time_vn": "2026-12-31T20:27:00",
@@ -1592,14 +1600,6 @@
    "headline": "Nhà Trắng yêu cầu Lầu Năm Góc mô phỏng phản ứng của Iran trước các đòn không kích của Mỹ",
    "body": "Axios: Nhà Trắng yêu cầu Lầu Năm Góc và tình báo đánh giá Iran đáp trả ra sao với từng kịch bản không kích; Trump vẫn cân nhắc chiến dịch chung với Israel. Chưa có dấu hiệu không kích sắp xảy ra.",
    "source": "Axios"
-  },
-  {
-   "time_vn": "2026-11-19T21:34:00",
-   "direction": "up",
-   "category": "ĐỊA CHÍNH TRỊ",
-   "headline": "Trump–Tập–Putin bàn tái cân bằng thương mại và nguồn cung dầu tinh chế",
-   "body": "Ba bên đồng ý tăng nguồn cung sản phẩm dầu tinh chế và bàn giảm vũ khí hạt nhân; giọng điệu hạ nhiệt thương mại/dầu mỏ, hỗ trợ tâm lý risk-on cho NQ.",
-   "source": "ForexFactory News"
   }
  ]
 }
