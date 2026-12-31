@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T20:41:00+07:00",
+ "updated_at": "2026-12-31T20:27:00+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -48,6 +48,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2026-12-31T20:27:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Preview phiên Mỹ tối 31/12: không có sự kiện folder đỏ, ngày mai thị trường đóng cửa",
+   "body": "NYSE/Nasdaq giao dịch đủ phiên cuối năm 21:30–04:00 giờ VN, trái phiếu Mỹ đóng sớm 14:00 ET theo SIFMA. Ngày 01/01/2027 thị trường Mỹ đóng cửa cả ngày dịp New Year's Day.",
+   "source": "ForexFactory feed; NYSE/Nasdaq; SIFMA"
   },
   {
    "time_vn": "2026-12-30T20:41:00",
@@ -1592,14 +1600,6 @@
    "headline": "Trump–Tập–Putin bàn tái cân bằng thương mại và nguồn cung dầu tinh chế",
    "body": "Ba bên đồng ý tăng nguồn cung sản phẩm dầu tinh chế và bàn giảm vũ khí hạt nhân; giọng điệu hạ nhiệt thương mại/dầu mỏ, hỗ trợ tâm lý risk-on cho NQ.",
    "source": "ForexFactory News"
-  },
-  {
-   "time_vn": "2026-11-19T20:29:00",
-   "direction": "neutral",
-   "category": "LỊCH",
-   "headline": "Tối nay không có sự kiện folder đỏ của Mỹ; thứ Sáu 20/11 giao dịch bình thường",
-   "body": "Preview đầu tối: tối T5 19/11 không có sự kiện folder đỏ nào ảnh hưởng NQ/QQQ; ngày mai T6 20/11 thị trường Mỹ giao dịch bình thường, không bank holiday.",
-   "source": "ForexFactory Calendar"
   }
  ]
 }
