@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:30:00+07:00",
+ "updated_at": "20:32+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -24,6 +24,14 @@
    "headline": "Luật siết xuất khẩu chip AI sẽ thành luật ngày 01/01 dù Trump không ký, NVDA premarket giảm khoảng 2–3%",
    "body": "Trump ngày 27/12 đảo ngược tuyên bố 24/12: không ký Export Controls Modernization Act nhưng cũng không phủ quyết, nên luật dự kiến tự thành luật ngày 01/01, chặn chip AI mạnh nhất như Blackwell sang Trung Quốc và bắt theo dõi chip xuất khẩu. Trung Quốc thứ Hai nhắc lại sẽ đáp trả nếu luật được triển khai, chưa nêu biện pháp cụ thể; NVDA premarket giảm khoảng 2–3%, SMH -1,9% lúc 06:34 ET — driver giảm riêng cho nhóm chip/NQ tối nay, cộng thêm vụ Cuba đã báo.",
    "source": "CNN/Reuters/WSJ/Straits Times"
+  },
+  {
+   "time_vn": "20:32",
+   "direction": "down",
+   "category": "TECH-AI",
+   "headline": "Anthropic chặn được đợt hack nhắm AI, CEO cảnh báo cả ngành phải siết bảo mật",
+   "body": "Reuters: Anthropic phát hiện và chặn nỗ lực xâm nhập tương tự vụ Google bị copy code Gemini 4, không có dấu hiệu mất source code, dữ liệu khách hàng/nhân viên hay model weights. CEO Dario Amodei nói tránh được phần nhiều nhờ may mắn, kêu gọi cả ngành tăng mạnh đầu tư bảo mật kể cả phải chậm phát triển model — đây là hãng AI thứ ba lộ diện trong đợt tấn công tuần này sau Google và Mistral, rủi ro đánh cắp IP AI lan rộng đè tâm lý nhóm AI/NQ tối nay dù Anthropic không bị xâm phạm.",
+   "source": "Reuters/GuruFocus"
   },
   {
    "time_vn": "20:25",
@@ -1592,14 +1600,6 @@
    "headline": "Tên lửa Houthi đánh trúng tháp PIF ở Riyadh — leo thang khu vực",
    "body": "Tên lửa Houthi đánh trúng tháp Public Investment Fund ở Riyadh rạng sáng 19/11, vỡ kính 7–8 tầng, chưa có thương vong báo cáo. Lần thứ 2 trong chưa đầy 2 tuần Houthi đánh trúng biểu tượng tài chính Riyadh; Saudi không kích trả đũa ở Yemen.",
    "source": "Reuters/AFP"
-  },
-  {
-   "time_vn": "2026-11-19T21:34:00",
-   "direction": "down",
-   "category": "ĐỊA CHÍNH TRỊ",
-   "headline": "IRGC: 5 tàu dầu trúng thủy lôi ở Hormuz *chưa kiểm chứng*",
-   "body": "Iran tuyên bố tổng cộng 5 tàu chở dầu trúng thủy lôi ở phía nam eo biển Hormuz, đang cháy và bị bỏ lại. Cả hai tuyên bố chưa được kiểm chứng độc lập; theo dõi giá dầu.",
-   "source": "IRNA/CGTN"
   }
  ]
 }
