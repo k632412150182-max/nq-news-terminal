@@ -1,5 +1,5 @@
 {
- "updated_at": "20:32+07:00",
+ "updated_at": "21:20+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -8,6 +8,14 @@
    "headline": "Intel nhận cam kết mua hơn 2 triệu chip AI Crescent Island từ ByteDance/Alibaba/Tencent, trị giá 16–22 tỷ USD, khi NVDA đình chỉ giao chip sang Trung Quốc",
    "body": "Reuters hôm nay: cam kết chưa phải đơn hàng chính thức, sản xuất hàng loạt dự kiến Q2/2027, giá 8.000–11.000 USD/chip so với khoảng 11.400 USD của RTX Pro 5500. INTC vẫn giảm đầu phiên vì gói siết xuất khẩu chip chờ Trump ký có thể chặn cả cơ hội này — hai chiều cho NQ: INTC hưởng lợi, NVDA mất thị phần Trung Quốc.",
    "source": "Reuters qua Yahoo Finance"
+  },
+  {
+   "time_vn": "21:20",
+   "direction": "volatile",
+   "category": "ĐỊA CHÍNH TRỊ",
+   "headline": "Liên quân do Saudi dẫn đầu: Houthi bắt đầu rải thủy lôi trôi ở nam Biển Đỏ, đã gỡ 26 quả",
+   "body": "Liên quân nói hải quân đã phát hiện và gỡ 26 thủy lôi Houthi rải dọc các tuyến hàng hải quốc tế ở nam Biển Đỏ, đe dọa tàu thương mại và chuỗi cung ứng toàn cầu. Đây là mặt trận hàng hải thứ hai bên cạnh Hormuz, làm tăng rủi ro dầu/vận tải và biến động hai chiều cho NQ/QQQ tối nay.",
+   "source": "Reuters / The Jerusalem Post"
   },
   {
    "time_vn": "21:19",
@@ -1592,14 +1600,6 @@
    "headline": "Anthropic chốt giá IPO 83 USD/cổ phiếu — IPO lớn nhất lịch sử; NQ futures +2%",
    "body": "Anthropic chốt giá IPO 83 USD/cp (khoảng chào bán 70–78), huy động ~81,3 tỷ USD, định giá ~1.500 tỷ USD, giao dịch trên Nasdaq với mã ANT. Nasdaq mở cửa +~2%, NVDA/AMD +~4%, INTC +8%, MU +6,5%.",
    "source": "Reuters/CNBC"
-  },
-  {
-   "time_vn": "2026-11-19T23:04:00",
-   "direction": "down",
-   "category": "ĐỊA CHÍNH TRỊ",
-   "headline": "Tên lửa Houthi đánh trúng tháp PIF ở Riyadh — leo thang khu vực",
-   "body": "Tên lửa Houthi đánh trúng tháp Public Investment Fund ở Riyadh rạng sáng 19/11, vỡ kính 7–8 tầng, chưa có thương vong báo cáo. Lần thứ 2 trong chưa đầy 2 tuần Houthi đánh trúng biểu tượng tài chính Riyadh; Saudi không kích trả đũa ở Yemen.",
-   "source": "Reuters/AFP"
   }
  ]
 }
