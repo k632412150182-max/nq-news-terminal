@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T20:25:00+07:00",
+ "updated_at": "2027-01-01T20:28:00+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -64,6 +64,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2027-01-01T20:28:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Preview tối 01/01: thị trường Mỹ đóng cửa New Year's Day, không folder đỏ, Iran hạ nhiệt một nhịp",
+   "body": "NYSE/Nasdaq + trái phiếu đóng cửa cả ngày New Year's Day, không sự kiện folder đỏ. Iran hạ nhiệt: Trump nói không kích nothing imminent, Tehran đăng cai họp ngoại trưởng khu vực đầu tuần tới; đối trọng, IRGC tuyên bố thêm 4 tàu dầu cháy ở Hormuz chưa kiểm chứng độc lập. Phiên regular mở lại thứ Hai 04/01 lúc 21:30 giờ VN.",
+   "source": "ForexFactory feed; NYSE/Nasdaq"
   },
   {
    "time_vn": "2027-01-01T20:25:00",
@@ -1592,14 +1600,6 @@
    "headline": "Houthi đe dọa các cảng Biển Đỏ của Saudi khi liên quân ra lệnh sơ tán Hodeidah",
    "body": "Liên quân Saudi yêu cầu dân thường sơ tán cảng Hodeidah (Biển Đỏ) hôm nay 20/11; Houthi đáp trả đe dọa đánh cảng Jeddah và mọi cảng Saudi ven Biển Đỏ nếu Hodeidah bị tấn công, cảnh báo không phận Saudi 'không an toàn' trong vài giờ tới và dọa đánh lại khu tài chính Riyadh — diễn biến mới sau vụ tên lửa trúng tháp PIF hôm 19/11.",
    "source": "Reuters"
-  },
-  {
-   "time_vn": "2026-11-20T20:25:00",
-   "direction": "neutral",
-   "category": "LỊCH",
-   "headline": "Tối nay không có sự kiện đỏ của Mỹ; thứ Bảy thị trường Mỹ nghỉ cuối tuần",
-   "body": "Tối nay không có sự kiện folder đỏ nào liên quan NQ/QQQ. Ngày mai thứ Bảy 21/11 thị trường Mỹ nghỉ cuối tuần (không phải bank holiday); ngày nghỉ toàn thị trường gần nhất là Thanksgiving 26/11, sẽ báo trước vào tối 25/11.",
-   "source": "ForexFactory feed"
   }
  ]
 }
