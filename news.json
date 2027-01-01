@@ -1,5 +1,5 @@
 {
- "updated_at": "21:20+07:00",
+ "updated_at": "2027-01-01T20:25:00+07:00",
  "items": [
   {
    "time_vn": "21:38",
@@ -64,6 +64,14 @@
    "headline": "Hai tàu trúng vật thể lạ ở eo biển Hormuz; Houthi đánh drone vào cơ sở khí Jeddah",
    "body": "UKMTO cho biết một tàu chở hàng rời và một tàu chở dầu trúng vật thể lạ trong hai vụ riêng biệt ở Hormuz cuối tuần, cả hai bốc cháy, không báo cáo thương vong. Liên quân do Saudi dẫn đầu xác nhận drone Houthi đánh trúng công ty khí Khazeen ở Jeddah ngày 20/12; tuyên bố thêm về Jazan và trạm bơm đường ống dầu chưa được Saudi xác nhận độc lập. Rủi ro dầu và risk-off đè lên NQ/QQQ đầu phiên.",
    "source": "UKMTO/Reuters"
+  },
+  {
+   "time_vn": "2027-01-01T20:25:00",
+   "direction": "neutral",
+   "category": "LỊCH",
+   "headline": "Preview 01/01: NYSE/Nasdaq đóng cửa New Year's Day, không sự kiện folder đỏ",
+   "body": "NYSE/Nasdaq và thị trường trái phiếu Mỹ đóng cửa cả ngày 01/01 (loại a, đã báo trước tối 31/12), feed ForexFactory không có sự kiện folder đỏ tối nay; phiên regular mở lại thứ Hai 04/01 lúc 21:30 giờ VN. Iran hạ nhiệt một nhịp: Trump nói không kích là \"nothing imminent\" và Tehran sẽ đăng cai họp ngoại trưởng 6 nước khu vực đầu tuần tới, nhưng phía Iran tuyên bố thêm 4 tàu dầu cháy do thủy lôi quanh Hormuz sáng nay (chưa kiểm chứng độc lập) nên rủi ro dầu vẫn treo tới đầu tuần.",
+   "source": "ForexFactory feed; NYSE holiday calendar; Reuters/AFP qua Al Jazeera, Straits Times, Xinhua"
   },
   {
    "time_vn": "2026-12-31T20:30:00",
@@ -1592,14 +1600,6 @@
    "headline": "Tối nay không có sự kiện đỏ của Mỹ; thứ Bảy thị trường Mỹ nghỉ cuối tuần",
    "body": "Tối nay không có sự kiện folder đỏ nào liên quan NQ/QQQ. Ngày mai thứ Bảy 21/11 thị trường Mỹ nghỉ cuối tuần (không phải bank holiday); ngày nghỉ toàn thị trường gần nhất là Thanksgiving 26/11, sẽ báo trước vào tối 25/11.",
    "source": "ForexFactory feed"
-  },
-  {
-   "time_vn": "2026-11-19T23:04:00",
-   "direction": "up",
-   "category": "TECH-AI",
-   "headline": "Anthropic chốt giá IPO 83 USD/cổ phiếu — IPO lớn nhất lịch sử; NQ futures +2%",
-   "body": "Anthropic chốt giá IPO 83 USD/cp (khoảng chào bán 70–78), huy động ~81,3 tỷ USD, định giá ~1.500 tỷ USD, giao dịch trên Nasdaq với mã ANT. Nasdaq mở cửa +~2%, NVDA/AMD +~4%, INTC +8%, MU +6,5%.",
-   "source": "Reuters/CNBC"
   }
  ]
 }
